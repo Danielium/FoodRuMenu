@@ -1,0 +1,2885 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta content="ru" http-equiv="content-language">
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+    <link href="https://static.static-food-2.ru/_next/static/d27fc1cd/manifest.json" rel="manifest">
+    <link href="https://food.ru/menu-na-nedelu" rel="canonical">
+    <meta content="https://static.static-food-2.ru/_next/static/media/socials-cover.c5f4f742.webp" property="og:image">
+    <meta content="image/webp" property="og:image:type">
+    <meta content="750" property="og:image:width">
+    <meta content="750" property="og:image:height">
+    <meta content="website" property="og:type">
+    <meta content="https://food.ru/menu-na-nedelu" property="og:url">
+    <meta content="ru_RU" property="og:locale">
+    <meta content="Food.ru" property="og:site_name">
+    <meta content="100003771258552" property="fb:admins">
+    <meta content="803590216931276" property="fb:app_id">
+    <meta content="https://static.static-food-2.ru/_next/static/media/socials-cover.c5f4f742.webp" property="vk:image">
+    <meta content="Food.ru" name="application-name">
+    <meta content="Food.ru" name="publisher">
+    <link href="https://static.static-food-2.ru/_next/static/media/favicon.4545e4a6.ico" rel="icon">
+    <link href="https://static.static-food-2.ru/_next/static/media/icon.static.d08393ce73d916d018f39ec7075459d2.svg"
+          rel="icon"
+          type="image/svg+xml">
+    <link href="https://static.static-food-2.ru/_next/static/media/apple-touch-icon.d9398326.png"
+          rel="apple-touch-icon">
+    <link href="https://static.static-food-2.ru/_next/static/media/apple-touch-icon-precomposed.d9398326.png"
+          rel="apple-touch-icon-precomposed">
+    <title>Меню на неделю с рецептами на каждый день для всей семьи</title>
+    <meta content="Меню на неделю с рецептами на каждый день для всей семьи" property="og:title">
+    <meta content="Составили для вас меню на неделю! Подборка интересных блюд на каждый день от редакции Food.ru. Разнообразные рецепты на завтрак, обед и ужин."
+          name="description">
+    <meta content="Составили для вас меню на неделю! Подборка интересных блюд на каждый день от редакции Food.ru. Разнообразные рецепты на завтрак, обед и ужин."
+          property="og:description">
+    <meta content="25" name="next-head-count">
+    <link crossorigin="anonymous" data-next-font="" href="/" rel="preconnect">
+    <link as="style" href="https://static.static-food-2.ru/_next/static/css/6ad1d24a9bfe6167.css" rel="preload">
+    <link data-n-g="" href="https://static.static-food-2.ru/_next/static/css/6ad1d24a9bfe6167.css" rel="stylesheet">
+    <link as="style" href="https://static.static-food-2.ru/_next/static/css/ddaa0e7363be05ac.css" rel="preload">
+    <link data-n-p="" href="https://static.static-food-2.ru/_next/static/css/ddaa0e7363be05ac.css" rel="stylesheet">
+    <style>
+        .grid_container__JBmS8 {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        @media (min-width: 1280px) {
+            .grid_container__JBmS8 {
+                max-width: 1280px;
+                padding: 0 40px;
+            }
+        }
+
+        /* New Main Content Styles */
+        .new_main_content_col {
+            width: 100%;
+        }
+        @media (min-width: 992px) {
+            .new_main_content_col {
+                width: 75%;
+                flex: 0 0 75%;
+                max-width: 75%;
+                padding-left: 24px;
+            }
+        }
+        .hero_section {
+            background-color: #F6F4F0;
+            border-radius: 20px;
+            display: flex;
+            overflow: hidden;
+            margin-bottom: 24px;
+            background-image: url('photos/banner_salad_1777400127315.png');
+            background-size: cover;
+            background-position: right center;
+            background-repeat: no-repeat;
+            min-height: 200px;
+        }
+        .hero_text_wrap {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 55%;
+        }
+        .hero_title {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1A1A1A;
+            line-height: 1.1;
+        }
+        .hero_subtitle {
+            font-size: 16px;
+            color: #666;
+        }
+        .recipes_row {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            margin-bottom: 24px;
+            padding-bottom: 8px;
+        }
+        .recipes_row::-webkit-scrollbar {
+            display: none;
+        }
+        .recipe_card {
+            flex: 1;
+            min-width: 220px;
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .recipe_card_text {
+            padding: 16px;
+            flex: 1;
+        }
+        .recipe_card_meta {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        .recipe_card_title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1A1A1A;
+            line-height: 1.4;
+        }
+        .recipe_card_image {
+            height: 160px;
+            width: 100%;
+            object-fit: cover;
+        }
+        .action_buttons_wrap {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .btn_open_menu {
+            flex: 2;
+            background: #1A1A1A;
+            color: #fff;
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-block;
+            transition: opacity 0.2s;
+        }
+        .btn_open_menu:hover { opacity: 0.9; }
+        .btn_settings {
+            flex: 1;
+            background: #fff;
+            color: #1A1A1A;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn_settings:hover { background: #f9f9f9; }
+        .mini_survey_block {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 16px;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        .mini_survey_icon {
+            width: 64px;
+            height: 64px;
+            background: #F4F4F4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 24px;
+        }
+        .mini_survey_content {
+            flex: 1;
+        }
+        .mini_survey_meta {
+            font-size: 11px;
+            color: #999;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+        .mini_survey_title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #1A1A1A;
+        }
+        .mini_survey_desc {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+        }
+        .btn_take_survey {
+            background: #1A1A1A;
+            color: #fff;
+            border-radius: 12px;
+            padding: 14px 28px;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .btn_take_survey:hover { opacity: 0.9; }
+        .filters_block {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .filters_title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #1A1A1A;
+        }
+        .filters_tags {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .filter_tag {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 20px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1A1A1A;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.2s;
+        }
+        .filter_tag:hover { background: #f9f9f9; }
+        .filter_tag.btn_settings_small {
+            background: #F4F4F4;
+            border-color: #F4F4F4;
+        }
+        .filter_tag.btn_settings_small:hover { background: #ebebeb; }
+        .tabs_block {
+            display: flex;
+            gap: 32px;
+            border-bottom: 1px solid #EBEBEB;
+            margin-bottom: 24px;
+        }
+        .tab_item {
+            font-size: 13px;
+            font-weight: 600;
+            color: #999;
+            padding-bottom: 16px;
+            text-transform: uppercase;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+        }
+        .tab_item.active {
+            color: #1A1A1A;
+            border-bottom: 2px solid #1A1A1A;
+        }
+
+        /* Survey Step Screen */
+        .survey_step_wrapper {
+            display: none;
+            width: 100%;
+            padding: 24px;
+            background: #fff;
+            border-radius: 20px;
+        }
+        .survey_header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 32px;
+            gap: 24px;
+        }
+        .survey_back_btn {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 50%;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .survey_back_btn:hover {
+            background: #f4f4f4;
+        }
+        .survey_progress_wrap {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .survey_progress_bar {
+            flex: 1;
+            height: 6px;
+            background: #EBEBEB;
+            border-radius: 3px;
+            position: relative;
+            overflow: hidden;
+        }
+        .survey_progress_fill {
+            position: absolute;
+            left: 0; top: 0; bottom: 0;
+            width: 50%;
+            background: #398829;
+            border-radius: 3px;
+        }
+        .survey_progress_text {
+            font-size: 16px;
+            color: #666;
+            font-weight: 500;
+        }
+        .survey_title_row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+        .survey_title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin: 0;
+        }
+        .survey_search_wrap {
+            position: relative;
+            width: 280px;
+        }
+        .survey_search_wrap svg {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+        }
+        .survey_search_input {
+            width: 100%;
+            padding: 12px 16px 12px 48px;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            font-size: 15px;
+            outline: none;
+            background: #f9f9f9;
+            transition: all 0.2s;
+        }
+        .survey_search_input:focus {
+            background: #fff;
+            border-color: #398829;
+        }
+        .cuisine_grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .cuisine_card {
+            background: #fff;
+            border: 2px solid #EBEBEB;
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .cuisine_card.selected {
+            border-color: #398829;
+            background: #eff6eb;
+        }
+        .cuisine_card img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .cuisine_card_title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1A1A1A;
+        }
+        .survey_footer {
+            display: flex;
+        }
+        .btn_survey_continue {
+            flex: 1;
+            background: #398829;
+            color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            opacity: 0.5;
+            pointer-events: none;
+        }
+        .btn_survey_continue.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        /* Survey Step 2 (Excludes) */
+        .survey_step_2_wrapper {
+            display: none;
+            width: 100%;
+            padding: 24px;
+            background: #fff;
+            border-radius: 20px;
+        }
+        .exclude_grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+        .exclude_card {
+            background: #fff;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            padding: 0;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.2s;
+            position: relative;
+            height: 160px;
+        }
+        .exclude_card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            pointer-events: none;
+            z-index: 1;
+        }
+        .exclude_card.selected {
+            border-color: #398829;
+        }
+        .exclude_check {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 24px;
+            height: 24px;
+            background: #398829;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transform: scale(0.5);
+            transition: all 0.2s;
+            z-index: 2;
+        }
+        .exclude_card.selected .exclude_check {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .exclude_icon {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 0;
+        }
+        .exclude_icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .exclude_card_title {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+            padding: 0;
+            z-index: 2;
+        }
+        .custom_exclude_wrap {
+            border: 1px solid #EBEBEB;
+            border-radius: 16px;
+            padding: 20px;
+        }
+        .custom_exclude_label {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 12px;
+        }
+        .custom_exclude_input_row {
+            display: flex;
+            gap: 12px;
+        }
+        .custom_exclude_input {
+            flex: 1;
+            background: #f9f9f9;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.2s;
+        }
+        .custom_exclude_input:focus {
+            background: #fff;
+            border-color: #e53935;
+        }
+        .btn_add_custom {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            padding: 0 24px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #1A1A1A;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn_add_custom:hover {
+            border-color: #e53935;
+            color: #e53935;
+        }
+        .custom_exclude_tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        .custom_tag {
+            background: #fff5f5;
+            color: #e53935;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .custom_tag_remove {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+        
+        /* Generated Menu Styles */
+        .generated_menu_wrapper {
+            display: none;
+            width: 100%;
+        }
+        .gm_banner {
+            position: relative;
+            width: 100%;
+            height: 240px;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-bottom: 24px;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .generated_menu_wrapper.expanded .gm_banner {
+            height: 0;
+            margin-bottom: 0;
+            opacity: 0;
+            pointer-events: none;
+        }
+        .gm_banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.6);
+        }
+        .gm_banner_content {
+            position: absolute;
+            top: 50%;
+            left: 40px;
+            transform: translateY(-50%);
+            color: #fff;
+        }
+        .gm_banner_title {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .gm_banner_subtitle {
+            font-size: 18px;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+        .gm_info_box {
+            background: #eff6eb;
+            border-radius: 16px;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+        }
+        .gm_info_text {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        .gm_info_text_inner h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1A1A1A;
+            margin: 0 0 4px 0;
+        }
+        .gm_info_text_inner p {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+        }
+        .gm_info_btn {
+            background: transparent;
+            border: 1px solid #398829;
+            color: #398829;
+            padding: 8px 24px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .gm_info_btn:hover {
+            background: #398829;
+            color: #fff;
+        }
+        .gm_description {
+            font-size: 16px;
+            color: #1A1A1A;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+        .gm_filters {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .gm_filter_chip {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 20px;
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #1A1A1A;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .gm_filter_chip:hover {
+            border-color: #ccc;
+        }
+        .gm_filter_chip.yellow {
+            background: #FFD400;
+            border-color: #FFD400;
+        }
+        .gm_grid_wrapper {
+            background: #fff;
+            border: 1px solid #EBEBEB;
+            border-radius: 20px;
+            padding: 32px;
+        }
+        .gm_grid_header {
+            display: grid;
+            grid-template-columns: 30px 1fr 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 24px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 600;
+            color: #999;
+            letter-spacing: 1px;
+        }
+        .gm_grid_row {
+            display: grid;
+            grid-template-columns: 30px 1fr 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+            align-items: stretch;
+        }
+        .gm_day_label {
+            font-size: 16px;
+            font-weight: 500;
+            color: #666;
+            padding-top: 16px;
+            text-align: center;
+        }
+        .gm_meal_card {
+            background: #FAF6F2;
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            min-height: 110px;
+        }
+        .gm_meal_info {
+            position: relative;
+            z-index: 2;
+            max-width: 60%;
+        }
+        .gm_meal_title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #1A1A1A;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+        .gm_meal_time {
+            font-size: 13px;
+            color: #666;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .gm_meal_photo {
+            position: absolute;
+            right: -28px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            z-index: 1;
+        }
+        .gm_swap_icon {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 24px;
+            height: 24px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 3;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .gm_meal_card.yellow_card {
+            background: #FFD400;
+        }
+        .gm_meal_card.yellow_card .gm_meal_title {
+            text-transform: uppercase;
+            font-size: 13px;
+            color: #1A1A1A;
+            margin-bottom: 4px;
+        }
+        .gm_meal_card.yellow_card .gm_meal_subtitle {
+            font-size: 14px;
+            color: #1A1A1A;
+            font-weight: 500;
+            line-height: 1.3;
+        }
+        .gm_load_more {
+            text-align: center;
+            font-size: 14px;
+            color: #999;
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #EBEBEB;
+        }
+
+        /* Settings Menu Styles */
+        .settings_menu_wrapper {
+            display: none;
+            width: 100%;
+            background: #fff;
+            border-radius: 20px;
+            padding: 32px 40px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+            margin-top: 24px;
+        }
+        .sm_header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+        .sm_title {
+            font-size: 20px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #1A1A1A;
+            letter-spacing: 0.5px;
+        }
+        .sm_status {
+            color: #398829;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .sm_section_title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            margin-top: 32px;
+        }
+        
+        /* Budget Grid */
+        .sm_budget_grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 32px;
+            margin-bottom: 16px;
+        }
+        .sm_budget_row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .sm_budget_day {
+            font-size: 15px;
+            color: #1A1A1A;
+            width: 24px;
+        }
+        .sm_budget_input_wrap {
+            position: relative;
+            flex: 1;
+        }
+        .sm_budget_input {
+            width: 100%;
+            border: 1px solid #EBEBEB;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 15px;
+            color: #1A1A1A;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .sm_budget_input:focus {
+            border-color: #FFD400;
+        }
+        
+        /* Убираем дефолтные стрелочки (spinners) у input type="number" */
+        .sm_budget_input::-webkit-outer-spin-button,
+        .sm_budget_input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .sm_budget_input[type=number] {
+            -moz-appearance: textfield;
+        }
+        .sm_budget_currency {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+            font-size: 15px;
+        }
+        .sm_total_budget {
+            font-size: 15px;
+            font-weight: 600;
+            color: #1A1A1A;
+            text-transform: uppercase;
+            margin-bottom: 32px;
+            padding-top: 16px;
+            border-top: 1px solid #EBEBEB;
+        }
+
+        /* Recommendations */
+        .sm_recom_wrap {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .sm_recom_btn {
+            flex: 1;
+            padding: 16px;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            background: #fff;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        .sm_recom_btn.active {
+            background: #FFD400;
+            border-color: #FFD400;
+        }
+        .sm_recom_title {
+            font-weight: 600;
+            font-size: 15px;
+            color: #1A1A1A;
+            margin-bottom: 4px;
+        }
+        .sm_recom_subtitle {
+            font-size: 13px;
+            color: #666;
+        }
+        .sm_recom_btn.active .sm_recom_subtitle {
+            color: #1A1A1A;
+        }
+        /* Stop List */
+        .sm_stop_tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .sm_stop_tag {
+            background: #FAF6F2;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #1A1A1A;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .sm_stop_tag_remove {
+            cursor: pointer;
+            color: #999;
+        }
+        .sm_stop_input_row {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .sm_stop_input {
+            flex: 1;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            padding: 12px 16px;
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .sm_stop_input:focus {
+            border-color: #FFD400;
+        }
+        .sm_stop_add_btn {
+            background: #FAF6F2;
+            border: none;
+            border-radius: 12px;
+            width: 48px;
+            font-size: 20px;
+            color: #1A1A1A;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .sm_stop_add_btn:hover {
+            background: #FFD400;
+        }
+
+        /* Simple Buttons (Meals, Portions) */
+        .sm_btn_row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .sm_simple_btn {
+            background: #FAF6F2;
+            border: 1px solid #FAF6F2;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #1A1A1A;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sm_simple_btn.active {
+            background: #FFD400;
+            border-color: #FFD400;
+        }
+        
+        .sm_checkbox_row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 32px;
+            cursor: pointer;
+        }
+        .sm_checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .sm_checkbox.checked {
+            border-color: #FFD400;
+            background: #FFD400;
+        }
+        .sm_checkbox_text {
+            font-size: 15px;
+            color: #1A1A1A;
+        }
+
+        /* Days Buttons */
+        .sm_day_btn_row {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 40px;
+        }
+        .sm_day_btn {
+            width: 44px;
+            height: 44px;
+            border: 1px solid #EBEBEB;
+            border-radius: 12px;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            color: #1A1A1A;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sm_day_btn.active {
+            background: #FFD400;
+            border-color: #FFD400;
+            font-weight: 600;
+        }
+
+        /* Submit */
+        .gm_load_more, .gm_hide_more {
+            text-align: center;
+            background: #f5f5f5;
+            border-radius: 12px;
+            padding: 16px;
+            color: #666;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        .gm_load_more:hover, .gm_hide_more:hover {
+            background: #ebebeb;
+            color: #333;
+        }
+        .generated_menu_wrapper.expanded .gm_load_more {
+            display: none;
+        }
+        .gm_hide_more {
+            display: none;
+        }
+        .generated_menu_wrapper.expanded .gm_hide_more {
+            display: block;
+        }
+        .gm_extra_rows {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .generated_menu_wrapper.expanded .gm_extra_rows {
+            max-height: 2000px;
+        }
+        .sm_submit_btn {
+            width: 100%;
+            background: #EAE3D9;
+            color: #1A1A1A;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 16px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background 0.2s;
+            margin-top: 16px;
+        }
+        .sm_submit_btn:hover {
+            background: #DFD5C8;
+        }
+    </style>
+    <noscript data-n-css=""></noscript>
+</head>
+<body>
+<div id="__next">
+    <div class="grid_container__JBmS8 grid_container_default__rXk3p"></div>
+    <div class="header_sticky__N4sZ3">
+        <div class="grid_container__JBmS8 grid_container_default__rXk3p">
+            <div class="grid_row__6w91D">
+                <div class="grid_col__GAj_L">
+                    <header class="header_header__LWAYg">
+                        <div class="header_navigationControl__DBCyi">
+                            <button aria-label="Мобильное меню" class="navigationControl_navigationControll__via4b">
+                                <svg fill="none" height="14" width="20" xmlns="http://www.w3.org/2000/svg">
+                                    <rect fill="#241F20" height="2" rx="1" width="20"></rect>
+                                    <rect fill="#241F20" height="2" rx="1" width="20" y="6"></rect>
+                                    <rect fill="#241F20" height="2" rx="1" width="20" y="12"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                        <a class="header_logo__5ZQzq" href="/">
+                            <svg aria-label="Логотип Food.ru" class="logo_logo__gNuAi" fill="none" role="img"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <rect fill="#FFDE00" height="100%" rx="13" width="100%"></rect>
+                                <symbol id="logo_svg__a" viewBox="0 0 50 50">
+                                    <path d="M10.155 7.376h4.13v16.406h-4.13V7.376Zm2.787 0h10.44v3.31H12.957v-3.31h-.016Zm.032 7.146h9.195v3.36h-9.195v-3.36ZM30.232 23.634a6.938 6.938 0 0 1-2.23-1.114 7.384 7.384 0 0 1-1.671-1.754c-.459-.672-.803-1.458-1.049-2.327a11.237 11.237 0 0 1-.344-2.851c0-1.033.115-1.983.344-2.852.23-.869.59-1.655 1.049-2.344a6.809 6.809 0 0 1 1.672-1.753 6.915 6.915 0 0 1 2.229-1.098 9.434 9.434 0 0 1 2.688-.377c.967 0 1.868.131 2.72.377.837.245 1.59.622 2.23 1.098a7.754 7.754 0 0 1 1.671 1.753c.476.689.82 1.475 1.066 2.344.245.869.36 1.835.36 2.851 0 1.033-.115 1.983-.36 2.852-.246.869-.59 1.655-1.066 2.327a7.717 7.717 0 0 1-1.671 1.754 6.614 6.614 0 0 1-2.23 1.114 9.666 9.666 0 0 1-2.72.377c-.967 0-1.852-.115-2.688-.377Zm4.097-3.081c.426-.148.803-.36 1.13-.64.328-.278.59-.639.804-1.048.197-.426.36-.901.475-1.442a8.82 8.82 0 0 0 .18-1.836c0-.688-.065-1.295-.18-1.835a6.79 6.79 0 0 0-.475-1.443 3.03 3.03 0 0 0-.803-1.049 3.485 3.485 0 0 0-1.131-.639 4.24 4.24 0 0 0-1.41-.23c-.508 0-.983.083-1.41.23-.426.148-.786.36-1.114.64-.327.278-.59.639-.803 1.048a5.328 5.328 0 0 0-.475 1.443 10.304 10.304 0 0 0-.147 1.835c0 .688.049 1.295.147 1.835.098.541.262 1.017.475 1.443.213.426.492.77.803 1.065.328.295.689.508 1.115.64.426.147.885.212 1.41.212.524 0 1-.082 1.409-.23ZM14.286 42.432a7.073 7.073 0 0 1-2.197-1.098 7.342 7.342 0 0 1-1.655-1.754 7.778 7.778 0 0 1-1.033-2.343 11.237 11.237 0 0 1-.344-2.852c0-1.033.115-1.983.344-2.851a8.062 8.062 0 0 1 1.033-2.36 7.035 7.035 0 0 1 1.655-1.754c.64-.475 1.377-.836 2.197-1.098a9.206 9.206 0 0 1 2.655-.377c.966 0 1.868.131 2.688.377.819.246 1.557.607 2.196 1.098a6.975 6.975 0 0 1 1.639 1.754c.458.688.803 1.475 1.048 2.36.246.868.36 1.835.36 2.851 0 1.033-.114 1.983-.36 2.852-.245.868-.59 1.655-1.049 2.343-.459.689-1 1.279-1.638 1.754-.64.492-1.377.852-2.197 1.098a9.35 9.35 0 0 1-2.688.377c-.95 0-1.835-.131-2.654-.377Zm4.031-3.081c.41-.164.771-.377 1.099-.64.311-.278.573-.622.77-1.048.197-.426.36-.901.475-1.458.115-.541.164-1.164.164-1.853 0-.688-.049-1.31-.164-1.852-.114-.54-.262-1.032-.475-1.458a3.168 3.168 0 0 0-1.869-1.688c-.41-.164-.868-.23-1.376-.23-.508 0-.95.082-1.36.23a4.29 4.29 0 0 0-1.098.639c-.328.279-.59.623-.804 1.049a5.256 5.256 0 0 0-.475 1.458c-.115.541-.164 1.164-.164 1.852 0 .689.05 1.312.164 1.853.115.54.262 1.032.475 1.458.213.426.475.77.803 1.049.328.279.689.491 1.099.639.41.147.852.23 1.36.23a3.39 3.39 0 0 0 1.377-.23ZM26.462 26.158h3.868v16.405h-3.868V26.158Zm7.818 13.03a3.192 3.192 0 0 0 1.164-.623c.327-.28.606-.623.836-1.017.23-.393.393-.852.508-1.376.114-.508.164-1.098.164-1.737a8.61 8.61 0 0 0-.164-1.787c-.115-.524-.28-1-.508-1.426a4.069 4.069 0 0 0-.836-1.049 3.48 3.48 0 0 0-1.164-.639 4.615 4.615 0 0 0-1.458-.213h-3.639l.28-3.195h3.36c1.032 0 1.966.114 2.818.344.852.23 1.606.59 2.262 1.049a6.88 6.88 0 0 1 1.672 1.704 7.326 7.326 0 0 1 1.032 2.295c.23.868.345 1.819.345 2.868 0 1.016-.115 1.95-.345 2.819-.23.852-.573 1.622-1.032 2.278a6.245 6.245 0 0 1-1.672 1.672c-.656.459-1.41.786-2.262 1.016-.852.23-1.787.344-2.819.344h-3.917l.443-3.196h3.474a3.566 3.566 0 0 0 1.458-.132Z"
+                                           fill="#251F20"></path>
+                                </symbol>
+                                <use href="#logo_svg__a"></use>
+                            </svg>
+                        </a>
+                        <div class="header_recipes__zAd65">
+                            <button class="rounded_link__BSJdo" type="button">
+                                <div class="rounded_button__WiLuy"><span class="rounded_buttonText__ZEBBq">Отправить рецепт</span><span
+                                        class="rounded_icon__1BwG6"><svg fill="none" height="17" role="presentation"
+                                                                         width="16"
+                                                                         xmlns="http://www.w3.org/2000/svg"><path
+                                        d="M15.814 2.633 13.894.688a.593.593 0 0 0-.867 0l-8.361 8.45a1.159 1.159 0 0 0-.124.167l-1.693 3.66a.65.65 0 0 0 .124.712.59.59 0 0 0 .702.125l3.613-1.715a.322.322 0 0 0 .165-.126l8.361-8.47A.606.606 0 0 0 16 3.05a.53.53 0 0 0-.186-.418zM6.648 11.02l-1.962.941.93-1.986 5.966-6.045 1.053 1.067-5.987 6.023zm6.833-6.923-1.053-1.066 1.012-1.025 1.053 1.067-1.012 1.024z"
+                                        fill="#241F20"></path><path
+                                        d="M14.08 7.695a.612.612 0 0 0-.62.627v6.923H1.24V2.801h7.556c.35 0 .62-.272.62-.628a.612.612 0 0 0-.62-.627H1.239A1.25 1.25 0 0 0 0 2.8v12.444c0 .69.557 1.255 1.239 1.255H13.46a1.25 1.25 0 0 0 1.238-1.255V8.322a.64.64 0 0 0-.619-.627z"
+                                        fill="#241F20"></path></svg></span>
+                                    <div class="rounded_iconDesktop__bqEzc">
+                                        <svg fill="none" role="presentation" viewBox="0 0 16 16"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <circle cx="8" cy="8" r="7.5" stroke="currentColor"></circle>
+                                            <path d="M8 4v8m4-4H4" stroke="currentColor" stroke-linecap="round"></path>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="header_searchInput__ZnreF">
+                            <form class="searchInput_form__2njl0" role="search">
+                                <div class="searchInput_searchBlock__Krwy2"><input class="searchInput_input__pL2xy"
+                                                                                   placeholder="Поиск по рецептам и материалам"
+                                                                                   type="search"
+                                                                                   value="">
+                                    <button aria-label="Открыть список фильтров" class="searchInput_filtersButton__3Rk7A"
+                                            type="button">
+                                        <svg fill="none" height="24" role="presentation" width="25"
+                                             xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M12.418 20.444h8.272a.444.444 0 1 0 0-.889h-8.272A2.003 2.003 0 0 0 10.468 18c-.95 0-1.748.665-1.95 1.555H2.912a.445.445 0 1 0 0 .89h5.606c.202.889.998 1.555 1.95 1.555.95 0 1.748-.665 1.95-1.556Zm6.667-8h1.605a.445.445 0 0 0 0-.889h-1.605A2.003 2.003 0 0 0 17.135 10c-.95 0-1.749.665-1.95 1.555H2.912a.445.445 0 1 0 0 .89h12.271c.203.889.999 1.555 1.95 1.555.95 0 1.748-.665 1.95-1.556Zm-10.667-8H20.69a.445.445 0 0 0 0-.888H8.42A2.003 2.003 0 0 0 6.467 2c-.95 0-1.748.665-1.95 1.556H2.912a.444.444 0 1 0 0 .889h1.606C4.72 5.334 5.516 6 6.468 6c.95 0 1.748-.665 1.95-1.555Z"
+                                                  fill="#241F20"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <button aria-label="Искать" class="searchInput_submitButton__nf3o_" type="submit">
+                                    <svg class="searchInput_searchSvg__sqDxD" fill="none" height="24" role="presentation"
+                                         width="24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M10.04 2.5a7.539 7.539 0 1 1 0 15.079 7.539 7.539 0 0 1 0-15.078ZM15.725 15.724 22 22"
+                                              stroke="#241F20" stroke-linecap="round" stroke-linejoin="round"
+                                              stroke-miterlimit="10"></path>
+                                    </svg>
+                                </button>
+                            </form>
+                        </div>
+                        <div class="header_rightIcons__N24AX">
+                            <div class="header_searchMobile__m3P5o">
+                                <button class="searchButtonMobile_searchButtonMobile__DbPY_">
+                                    <svg fill="none" height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M10.04 2.5a7.539 7.539 0 1 1 0 15.079 7.539 7.539 0 0 1 0-15.078ZM15.725 15.724 22 22"
+                                              stroke="#241F20" stroke-linecap="round" stroke-linejoin="round"
+                                              stroke-miterlimit="10"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="chatbot_chatbot__6r7i_"><a href="/avoka-bot">
+                                <svg class="chatbot_icon__ub8EX" fill="none" height="24" width="24"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#chatbot_svg__a)">
+                                        <path d="M16.112 11.489c.517.146.517.876 0 1.022-1.945.548-3.874 1.346-4.94 2.412-1.065 1.065-1.863 2.994-2.41 4.939a.53.53 0 0 1-1.023 0c-.548-1.945-1.346-3.874-2.412-4.94-1.065-1.065-2.994-1.863-4.939-2.41-.517-.147-.517-.877 0-1.023 1.945-.548 3.874-1.346 4.94-2.412 1.065-1.065 1.863-2.994 2.41-4.939a.53.53 0 0 1 1.023 0c.548 1.945 1.346 3.874 2.412 4.94 1.065 1.065 2.994 1.863 4.939 2.41"
+                                              fill="url(#chatbot_svg__b)"></path>
+                                        <path d="M23.753 18.425c.33.093.33.557 0 .65-1.238.35-2.465.857-3.143 1.535s-1.186 1.905-1.535 3.143a.338.338 0 0 1-.65 0c-.35-1.238-.857-2.465-1.535-3.143s-1.905-1.186-3.143-1.535a.338.338 0 0 1 0-.65c1.238-.35 2.465-.857 3.143-1.535s1.186-1.905 1.535-3.143a.338.338 0 0 1 .65 0c.35 1.238.857 2.465 1.535 3.143s1.905 1.186 3.143 1.535"
+                                              fill="url(#chatbot_svg__c)"></path>
+                                        <path d="M20.824 3.518a.241.241 0 0 1 0 .464c-.884.25-1.761.612-2.246 1.097-.484.484-.846 1.36-1.096 2.245a.241.241 0 0 1-.464 0c-.25-.884-.612-1.761-1.097-2.245-.484-.485-1.36-.848-2.245-1.097a.241.241 0 0 1 0-.464c.884-.25 1.761-.612 2.246-1.097.484-.484.846-1.36 1.096-2.245a.241.241 0 0 1 .464 0c.25.884.612 1.761 1.096 2.245s1.362.848 2.246 1.097"
+                                              fill="url(#chatbot_svg__d)"></path>
+                                    </g>
+                                    <defs>
+                                        <linearGradient gradientUnits="userSpaceOnUse" id="chatbot_svg__b" x1="0" x2="8.25" y1="3.75"
+                                                        y2="20.25">
+                                            <stop stop-color="#c3fe21"></stop>
+                                            <stop offset="1" stop-color="#ff4356"></stop>
+                                        </linearGradient>
+                                        <linearGradient gradientUnits="userSpaceOnUse" id="chatbot_svg__c" x1="13.5" x2="18.75" y1="13.5"
+                                                        y2="24">
+                                            <stop stop-color="#c3fe21"></stop>
+                                            <stop offset="1" stop-color="#ff4356"></stop>
+                                        </linearGradient>
+                                        <linearGradient gradientUnits="userSpaceOnUse" id="chatbot_svg__d" x1="13.5" x2="17.25" y1="0"
+                                                        y2="7.5">
+                                            <stop stop-color="#c3fe21"></stop>
+                                            <stop offset="1" stop-color="#ff4356"></stop>
+                                        </linearGradient>
+                                        <clipPath id="chatbot_svg__a">
+                                            <path d="M0 0h24v24H0z" fill="#fff"></path>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </a></div>
+                            <button aria-label="Корзина" class="cart_cartWrapper__cDmoN">
+                                <svg fill="none" height="19" role="presentation" width="20"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7.525.142a.474.474 0 0 0-.7.025l-3.8 4.025H2.45A2.45 2.45 0 0 0 0 6.667a2.475 2.475 0 0 0 1.55 2.275l1.175 7.274a2.5 2.5 0 0 0 2.475 2.1h9.6a2.5 2.5 0 0 0 2.475-2.1l1.175-7.274A2.476 2.476 0 0 0 20 6.667a2.45 2.45 0 0 0-2.45-2.475h-.325l-3.8-4.025a.474.474 0 0 0-.7-.025.476.476 0 0 0-.025.7l3.15 3.35H4.4L7.55.842a.475.475 0 0 0-.025-.7Zm-4.45 12h2.3l.225 2H3.4l-.325-2Zm3.3 0H9.5v2H6.6l-.225-2Zm3.125 3v2.174H6.95l-.25-2.175h2.8Zm1 0H2.3l-.25 2.174H10.5v-2.175Zm0-1v-2h2.625l-.225 2h-2.4Zm3.625-2h2.8l-.325 2h-2.7l.225-2Zm.1-1 .225-2.025h2.95l-.325 2.024h-2.85Zm-1 0H10.5V9.117h2.95l-.225 2.025Zm-3.725 0H6.275L6.05 9.117H9.5v2.024ZM5.05 9.117l.225 2.024h-2.35L2.6 9.117h2.45Zm-1.325 6.95-.15-.925H5.7l.25 2.174H5.2a1.474 1.474 0 0 1-1.475-1.25Zm11.075 1.25h-1.25l.25-2.175h2.625l-.15.924a1.474 1.474 0 0 1-1.475 1.25ZM19 6.666a1.45 1.45 0 0 1-1.45 1.45H2.45A1.45 1.45 0 0 1 1 6.667a1.476 1.476 0 0 1 1.45-1.475h15.1A1.474 1.474 0 0 1 19 6.667Z"
+                                          fill="#241F20"></path>
+                                </svg>
+                            </button>
+                            <button aria-label="Авторизоваться" class="loginButton_login__ynDRq">
+                                <div class="loginButton_text__f23lG">Войти</div>
+                                <div class="loginButton_icon__dv_0u">
+                                    <svg fill="none" height="18" role="presentation" width="15"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M.946 9.513H10l-2.585 2.584a.512.512 0 1 0 .725.725l3.46-3.459.008-.01a.524.524 0 0 0 .056-.068c.01-.015.017-.03.025-.046.007-.014.016-.028.022-.042l.018-.057.011-.04a.523.523 0 0 0 .01-.1v-.005a.52.52 0 0 0-.01-.095c-.003-.017-.01-.033-.015-.05-.004-.015-.008-.03-.014-.045-.008-.021-.02-.04-.03-.06-.006-.009-.01-.019-.017-.028a.53.53 0 0 0-.065-.08L8.142 5.177a.511.511 0 0 0-.726 0c-.2.2-.2.525 0 .725L10 8.487H.946a.513.513 0 1 0 0 1.026ZM4.71 5.717c.284 0 .513-.23.513-.513V1.539c0-.283.23-.513.513-.513h7.724c.283 0 .513.23.513.513V16.46c0 .283-.23.513-.513.513H5.737a.513.513 0 0 1-.513-.513v-3.528a.513.513 0 1 0-1.026 0v3.528c0 .849.69 1.539 1.54 1.539h7.723A1.54 1.54 0 0 0 15 16.461V1.54A1.54 1.54 0 0 0 13.461 0H5.737a1.54 1.54 0 0 0-1.539 1.539v3.665c0 .283.23.513.513.513Z"
+                                              fill="#241F20"></path>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </header>
+                </div>
+            </div>
+        </div>
+        <div class="Toastify" id="baseContainer"></div>
+    </div>
+    <div class="grid_container__JBmS8 grid_container_default__rXk3p">
+        <div class="grid_row__6w91D">
+            <div class="grid_col__GAj_L grid_col_sm_0__zEMhQ grid_col_md_0__HYoeR grid_col_lg_3__m_gG4">
+            <div class="aside_wrapper__e1aeU">
+                <nav aria-label="Навигация по сайту"
+                     class="mainNavigation_wrapper__Io34p aside_mainNavigation__Di3ws">
+                    <div aria-label="Внутренняя навигация" class="section_section__mNDEY" role="navigation">
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Рецепты" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/recipes">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://static.static-food-2.ru/_next/static/media/recepty.647faf25.webp)"></div>
+                                    Рецепты</a></div>
+                                <button aria-controls=":Ram3cm:" aria-expanded="false" aria-label="Рецепты"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:Ram3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:Ram3cm:" class="threeTieredCategory_subCategoriesWrapper__jf_oN threeTieredCategory_hidenSubCategoriesWrapper__9XuhU" id=":Ram3cm:"
+                                 role="region">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/recipes/ot-redakcii-foodru/dostupnyi-zozh">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Доступный ЗОЖ</div>
+                                </a>
+                                    <div aria-label="Доступный ЗОЖ" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/ot-redakcii-foodru/bazovyi-uroven">Базовый уровень</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/ot-redakcii-foodru/prodvinutyi-uroven">Продвинутый
+                                        уровень</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/zakuski">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Закуски</div>
+                                </a>
+                                    <div aria-label="Закуски" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/rulety">Рулеты</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/hachapuri">Хачапури</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/holodec">Холодец</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/zalivnoe">Заливное</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/buterbrody">Бутерброды</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/tartar">Тартар</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/shaurma">Шаурма</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/tartaletki">Тарталетки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/pashtety">Паштеты</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zakuski/chipsy">Чипсы</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/salaty">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Салаты</div>
+                                </a>
+                                    <div aria-label="Салаты" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/olive">Оливье</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/salaty-s-krabovymi-palochkami">Крабовый</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/seledka-pod-shuboi">Селедка под шубой</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/grecheskii-salat">Греческий</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/vinegret">Винегрет</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/salat-mimoza">Мимоза</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/salat-cezar">Цезарь</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/ovoshchnye-salaty">Овощные</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/salaty-s-krevetkami">С креветками</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/salaty/salaty-s-kuricei">Куриные</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/recipes/pervye-bliuda">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Первые блюда</div>
+                                </a>
+                                    <div aria-label="Первые блюда" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/supy">Супы</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/supy-piure">Супы-пюре</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/ovoshchnye-supy">Овощные супы</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/borshch">Борщ</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/soljanka">Солянка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/rassolnik">Рассольник</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/harcho">Харчо</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/okroshka">Окрошка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/shchi">Щи</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/pervye-bliuda/supy-s-ryboi">Рыбные</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/recipes/vtorye-bliuda">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Вторые блюда</div>
+                                </a>
+                                    <div aria-label="Вторые блюда" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/bliny">Блины</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/golubcy">Голубцы</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/syrniki">Сырники</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/kotlety">Котлеты</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/oladi">Оладьи</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/zapekanka">Запеканка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/plov">Плов</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/pelmeni">Пельмени</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/shashlyk">Шашлык</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vtorye-bliuda/kashi">Каши</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/garniry">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Гарниры</div>
+                                </a>
+                                    <div aria-label="Гарниры" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-grechki">Гречка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-risa">Рис</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/makarony-na-garnir">Макароны</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-perlovki">Перловка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-bulgura">Булгур</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-kapusty">Капуста</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-kartoshki">Картошка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-svekly">Свекла</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-kukuruzy">Кукуруза</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/garniry/garniry-iz-kabachkov">Кабачки</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/deserty">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Десерты</div>
+                                </a>
+                                    <div aria-label="Десерты" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/torty">Торты</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/pechene">Печенье</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/varene">Варенье</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/kremy">Кремы</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/pankeik">Панкейки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/keks">Кекс</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/biskvit">Бисквит</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/pirozhnye">Пирожные</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/morozhenoe">Мороженое</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/deserty/chizkeik">Чизкейк</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/vypechka">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Выпечка</div>
+                                </a>
+                                    <div aria-label="Выпечка" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/testo">Тесто</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/pirogi">Пироги</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/sharlotka">Шарлотка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/picca">Пицца</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/hbread">Хлеб</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/vafli">Вафли</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/pirozhki">Пирожки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/chebureki">Чебуреки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/bulochki">Булочки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/vypechka/mannik">Манник</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/napitki">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Напитки</div>
+                                </a>
+                                    <div aria-label="Напитки" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/soki">Соки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/kokteili">Коктейли</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/kompoty">Компоты</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/nastoiki">Настойки</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/kakao">Какао</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/kvas">Квас</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/glintvein">Глинтвейн</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/chai">Чай</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/kofe">Кофе</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/napitki/smuzi">Смузи</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/recipes/zagotovki">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Заготовки и консервы</div>
+                                </a>
+                                    <div aria-label="Заготовки и консервы" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/pomidory-na-zimu">Помидоры на зиму</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/perec-na-zimu">Перец на зиму</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/kabachki-na-zimu">Кабачки на зиму</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/salaty-na-zimu">Салаты на зиму</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/lecho">Лечо</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/adzhika">Аджика</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/sousy-na-zimu">Соусы на зиму</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/zagotovki-iz-ogurcov">Заготовки из
+                                        огурцов</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                      href="/recipes/zagotovki/domashnii-syr">Домашний сыр</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/zagotovki/konservirovanie">Консервирование</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/recipes/sousy-i-marinady">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Соусы и маринады</div>
+                                </a>
+                                    <div aria-label="Соусы и маринады" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/domashnii-maionez">Домашний
+                                        майонез</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                      href="/recipes/sousy-i-marinady/slivochnye-sousy">Сливочные
+                                        соусы</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                    href="/recipes/sousy-i-marinady/tomatnye-sousy">Томатные
+                                        соусы</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                    href="/recipes/sousy-i-marinady/podliva">Подлива</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/marinady-dlja-ryby">Маринады для
+                                        рыбы</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                   href="/recipes/sousy-i-marinady/tkemali">Ткемали</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/guakamole">Гуакамоле</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/domashnii-ketchup">Домашний кетчуп</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/sous-tartar">Соус тартар</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/recipes/sousy-i-marinady/chesnochnye-sousy">Чесночные соусы</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Умный помощник" class="categoryHeader_wrapper__xLYXt oneTieredCategory_category__iVNIM categoryHeader_withBadge__P_Q_d"
+                                 role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/avoka-bot">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://cdn.food.ru/unsigned/fit/150/150/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy9zdGF0aWMvYXZva2Ffc2lkZV9tZW51LnBuZw.png)"></div>
+                                    Умный помощник</a>
+                                    <div class="badge_badge__emaGo badge_new__hMT5r" role="status">новое</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Спецпроекты" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/specproekty">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://cdn.food.ru/unsigned/fit/150/150/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy9zdGF0aWMvc2lkZV9tZW51X3NwZWNwcm9la3R5LnBuZw.png)"></div>
+                                    Спецпроекты</a></div>
+                                <button aria-controls=":Rqm3cm:" aria-expanded="false" aria-label="Спецпроекты"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:Rqm3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:Rqm3cm:" class="twoTieredCategory_subCategoriesWrapper__0Zehg twoTieredCategory_hidenSubCategoriesWrapper__Z0sym" id=":Rqm3cm:"
+                                 role="region">
+                                <a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T" href="https://clck.ru/3RmGrh"
+                                   rel="noopener noreferrer nofollow"
+                                   target="_blank">Музей панк-эры</a><a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                                                                      href="https://clck.ru/3Sy7pK"
+                                                                                      rel="noopener noreferrer nofollow"
+                                                                                      target="_blank">Пасха
+                                со «Станцией молочной»</a><a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T" href="https://terka.food.ru/?utm_campaign=cn.terka_ct._ds.20250428&amp;utm_source=food&amp;utm_medium=refferal&amp;utm_content=plc.button_dsrca.web"
+                                                             rel="noopener noreferrer nofollow"
+                                                             target="_blank">Ваши
+                                истории в «Тёрке»</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="https://food.ru/tags/dostupnyi-zozh">Доступный ЗОЖ</a><a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                                                                                   href="https://eda.x5.ru/?utm_source=specialproject&amp;utm_medium=foodru&amp;utm_campaign=november"
+                                                                                                   rel="noopener noreferrer nofollow"
+                                                                                                   target="_blank">Система
+                                качества Х5</a></div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Полезные сервисы" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/servisy">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://cdn.food.ru/unsigned/fit/150/150/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy9zdGF0aWMvc2lkZV9tZW51X3NlcnZpc3kucG5n.png)"></div>
+                                    Полезные сервисы</a></div>
+                                <button aria-controls=":R12m3cm:" aria-expanded="true" aria-label="Полезные сервисы"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R12m3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O categoryHeader_chevron_opened__HddAx" fill="none" role="presentation"
+                                         viewBox="0 0 12 12"
+                                         xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="false" aria-labelledby="ctrl_:R12m3cm:" class="twoTieredCategory_subCategoriesWrapper__0Zehg" id=":R12m3cm:"
+                                 role="region"><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T twoTieredCategory_active__CTavN"
+                                    href="/menu-na-nedelu">Меню на неделю</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/kalkulyator-kalorii">Калькулятор калорий</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/shop/perekrestok/catalog">Магазин</a></div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Главное о еде" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/magazines">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://static.static-food-2.ru/_next/static/media/main-about-food.7e03e92b.webp)"></div>
+                                    Главное о еде</a></div>
+                                <button aria-controls=":R1am3cm:" aria-expanded="false" aria-label="Главное о еде"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R1am3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:R1am3cm:" class="threeTieredCategory_subCategoriesWrapper__jf_oN threeTieredCategory_hidenSubCategoriesWrapper__9XuhU" id=":R1am3cm:"
+                                 role="region">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/magazines/akademija">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="Академия"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDUyMi9pN0FFdm8ucG5n.jpg"
+                                            title="Академия">Академия
+                                    </div>
+                                </a>
+                                    <div aria-label="Академия" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/akademija/master-klassy">Кулинарные мастер-классы</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/akademija/osnovy-kulinarii">Основы кулинарии</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/magazines/vse-o-ede">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="Все о еде"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMwNi8zd2pKZUYucG5n.jpg"
+                                            title="Все о еде">Все о еде
+                                    </div>
+                                </a>
+                                    <div aria-label="Все о еде" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/vse-o-ede/eda-i-razvlechenija">еда и развлечения</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/vse-o-ede/eda-ne-doma">еда не дома</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/vse-o-ede/kak-gotovit">как готовить</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/vse-o-ede/kak-obustroit-kuhniu">как обустроить
+                                        кухню</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                    href="/magazines/vse-o-ede/kak-ekonomit">как экономить</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/vse-o-ede/otvetstvennyi-podhod">ответственный
+                                        подход</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                     href="/magazines/vse-o-ede/chto-sest">что съесть</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/magazines/gotovim-detjam">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="Готовим детям"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMwNi8zOVRSckYucG5n.jpg"
+                                            title="Готовим детям">Готовим детям
+                                    </div>
+                                </a>
+                                    <div aria-label="Готовим детям" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/gotovim-detjam/gotovim-s-detmi">готовим с детьми</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/gotovim-detjam/zdorovye-privychki">здоровые
+                                        привычки</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                       href="/magazines/gotovim-detjam/kak-nakormit">как
+                                        накормить</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                        href="/magazines/gotovim-detjam/pravilnyi-podhod">правильный
+                                        подход</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                     href="/magazines/gotovim-detjam/chem-kormit">чем кормить</a>
+                                    </div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/magazines/zozh">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="ЗОЖ"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMwNi8zYnFOeDcucG5n.jpg" title="ЗОЖ">ЗОЖ
+                                    </div>
+                                </a>
+                                    <div aria-label="ЗОЖ" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/zozh/eda-i-ves">еда и вес</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/zozh/eda-i-psihologija">еда и психология</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/zozh/zdorovaja-eda">здоровая еда</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/zozh/lichnyi-opyt">личный опыт</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/zozh/polza-ili-vred">польза или вред</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/magazines/muzhskaja-kuhnja">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="Мужская кухня"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMwNi90aEJYcUwucG5n.jpg"
+                                            title="Мужская кухня">Мужская кухня
+                                    </div>
+                                </a>
+                                    <div aria-label="Мужская кухня" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/muzhskaja-kuhnja/kak-otdohnut">как отдохнуть</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/muzhskaja-kuhnja/kultura-mjasa">культура мяса</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/muzhskaja-kuhnja/na-ogne">на огне</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/muzhskaja-kuhnja/otkrytija">открытия</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/muzhskaja-kuhnja/tehnika-i-devaisy">техника и
+                                        девайсы</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                      href="/magazines/muzhskaja-kuhnja/chto-prigotovit">что
+                                        приготовить</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/magazines/pro-zagotovki">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf"><img
+                                            alt="Про заготовки"
+                                            class="twoTieredSubCategory_icon__VEEQk" src="https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy8yMDI1MDMwNi8zZzRld2IucG5n.jpg"
+                                            title="Про заготовки">Про заготовки
+                                    </div>
+                                </a>
+                                    <div aria-label="Про заготовки" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/magazines/pro-zagotovki/kak-varit-varene">как варить
+                                        варенье</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                      href="/magazines/pro-zagotovki/kak-zamorazhivat">как
+                                        замораживать</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                           href="/magazines/pro-zagotovki/kak-koptit">как
+                                        коптить</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                      href="/magazines/pro-zagotovki/kak-solit-i-marinovat">как
+                                        солить и мариновать</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                                  href="/magazines/pro-zagotovki/kak-sushit-i-vjalit">как
+                                        сушить и вялить</a><a class="twoTieredSubCategory_innerCategory__raWMu"
+                                                              href="/magazines/pro-zagotovki/kak-hranit">как
+                                        хранить</a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Энциклопедия" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/encyclopedia">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://static.static-food-2.ru/_next/static/media/encyclopedia.b494db50.webp)"></div>
+                                    Энциклопедия</a></div>
+                                <button aria-controls=":R1im3cm:" aria-expanded="false" aria-label="Энциклопедия"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R1im3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:R1im3cm:" class="twoTieredCategory_subCategoriesWrapper__0Zehg twoTieredCategory_hidenSubCategoriesWrapper__Z0sym" id=":R1im3cm:"
+                                 role="region">
+                                <a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                   href="/encyclopedia/wines">Винная энциклопедия</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/products">Продукты</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/kulinarnyj-kalkulyator">Кулинарный калькулятор</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/encyclopedia/tablitsa-vesov">Таблицы мер и весов</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/encyclopedia/dishes">Блюда</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/encyclopedia/instruments">Посуда и инструменты</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/encyclopedia/terms">Термины</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/encyclopedia/national-cuisines">Кухни мира</a></div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Для гостей «Пятёрочки»" class="categoryHeader_wrapper__xLYXt"
+                                 role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/tags/dlja-gostei-pyaterochki">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy9zdGF0aWMvNS1rYS5wbmc.jpg)"></div>
+                                    Для гостей «Пятёрочки»</a></div>
+                                <button aria-controls=":R1qm3cm:" aria-expanded="false" aria-label="Для гостей «Пятёрочки»"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R1qm3cm:"
+                                        type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:R1qm3cm:" class="threeTieredCategory_subCategoriesWrapper__jf_oN threeTieredCategory_hidenSubCategoriesWrapper__9XuhU" id=":R1qm3cm:"
+                                 role="region">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/tags/razbiraemsja-v-vine">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Разбираемся в вине</div>
+                                </a></div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/tags/marki-pjatrochki">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Марки «Пятёрочки»</div>
+                                </a>
+                                    <div aria-label="Марки «Пятёрочки»" class="twoTieredSubCategory_innerCategoriesWrapper__B_RhH"
+                                         role="region" style=""><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/liebendorf">liebendorf</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/mjasnaja-ferma">мясная ферма</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu" href="/tags/restoria">Рестория</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/milk-station">Станция молочная</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/global-village">Global Village</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/selyanochka">Селяночка</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/global-village-selection">Global Village Selection</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/fish-house">Fish House</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu" href="/tags/viruchai">Выручай</a><a
+                                            class="twoTieredSubCategory_innerCategory__raWMu"
+                                            href="/tags/Premissimo">Premissimo</a></div>
+                                </div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/tags/ne-lishnee-a-vkusnoe">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Не лишнее, а вкусное</div>
+                                </a></div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT"
+                                        href="/tags/povyshaem-gradus">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Повышаем градус</div>
+                                </a></div>
+                                <hr class="threeTieredCategory_divider__AQDNz">
+                                <div class="twoTieredSubCategory_wrapper__WDZtd"><a
+                                        class="twoTieredSubCategory_subCategory__yswcT" href="/tags/red-price">
+                                    <div class="twoTieredSubCategory_linkWrapper__Jg2Nf">Бюджету на пользу</div>
+                                </a></div>
+                            </div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Перекрёсток вкусов и идей" class="categoryHeader_wrapper__xLYXt"
+                                 role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/tags/perekrestok-vkusov">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://cdn.food.ru/unsigned/fit/640/480/ce/0/czM6Ly9tZWRpYS9waWN0dXJlcy9zdGF0aWMvUGVyZWtyZXN0b2sucG5n.jpg)"></div>
+                                    Перекрёсток вкусов и идей</a></div>
+                                <button aria-controls=":R22m3cm:" aria-expanded="false" aria-label="Перекрёсток вкусов и идей"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R22m3cm:"
+                                        type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:R22m3cm:" class="twoTieredCategory_subCategoriesWrapper__0Zehg twoTieredCategory_hidenSubCategoriesWrapper__Z0sym" id=":R22m3cm:"
+                                 role="region">
+                                <a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                   href="/tags/fav-product-perek">Продукт недели в «Перекрёстке»</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/tags/market-perekrestok">Маркет Перекрёсток</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/tags/zelenaja-linija">Зеленая линия</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/tags/gotovaja-eda-perkrestka">Готовая еда «Перекрёстка»</a></div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="Покупки в Чижике по-умному" class="categoryHeader_wrapper__xLYXt oneTieredCategory_category__iVNIM"
+                                 role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/tags/chizhik">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://static.static-food-2.ru/_next/static/media/chizhik.55a2f8df.webp)"></div>
+                                    Покупки в Чижике по-умному</a></div>
+                            </div>
+                        </div>
+                        <div class="section_category__JfXE0">
+                            <div aria-label="О проекте" class="categoryHeader_wrapper__xLYXt" role="group">
+                                <div class="categoryHeader_titleWithBadge___mHtI"><a
+                                        class="categoryHeader_title__jr4F0" href="/about">
+                                    <div class="categoryHeader_icon__Fj2vZ"
+                                         style="background-image:url(https://static.static-food-2.ru/_next/static/media/about-project.3790d08a.webp)"></div>
+                                    О проекте</a></div>
+                                <button aria-controls=":R2im3cm:" aria-expanded="false" aria-label="О проекте"
+                                        class="categoryHeader_button__nGpLJ" id="ctrl_:R2im3cm:" type="button">
+                                    <svg class="categoryHeader_chevron__oVH4O" fill="none" role="presentation"
+                                         viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="m1 4 4.293 4.293a1 1 0 0 0 1.414 0L11 4" stroke="#241F20"
+                                              stroke-linecap="round"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div aria-hidden="true" aria-labelledby="ctrl_:R2im3cm:" class="twoTieredCategory_subCategoriesWrapper__0Zehg twoTieredCategory_hidenSubCategoriesWrapper__Z0sym" id=":R2im3cm:"
+                                 role="region">
+                                <a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T oneTieredSubCategory_desktop__Z1jHV"
+                                   href="/menu-na-nedelu#app-links">Наше приложение</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T oneTieredSubCategory_desktop__Z1jHV"
+                                    href="/menu-na-nedelu#social-links">Социальные сети</a><a class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                                                                              href="https://hh.ru/employer/4233?dpt=retail-4233-media&amp;hhtmFrom=vacancy#media"
+                                                                                              rel="noopener noreferrer nofollow"
+                                                                                              target="_blank">Вакансии</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="mailto:help@support.food.ru?subject=%5BWEB%5D%5BFOODRU%5D%5BSIDEMENU%5D%5BFORM%5D%20Food.ru%3A%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B2%D1%8F%D0%B7%D1%8C%20%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F%20web-%D1%81%D0%B0%D0%B9%D1%82%D0%B0">Написать
+                                нам</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/about/privacy-policy" target="_blank">Политика конфиденциальности</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/about/tos" target="_blank">Пользовательское соглашение</a><a
+                                    class="oneTieredSubCategory_link__SLHDO twoTieredCategory_subCategory__m5j8T"
+                                    href="/about/recommendations" target="_blank">Рекомендательные технологии</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stack_root__2_z26 stack_vertical__H6RKc stack_spacing-8__tNeBT">
+                        <button class="button_button__dH_JC button_yellow__aa2_c button_filled__Frax_ regular_button__ga27K button_fullWidth__laeyy"
+                                type="button">отправить рецепт
+                            <svg class="button_suffix__ZStgv regular_icon__C3oIq" fill="none" viewBox="0 0 16 16"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="8" cy="8" r="7.5" stroke="currentColor"></circle>
+                                <path d="M8 4v8m4-4H4" stroke="currentColor" stroke-linecap="round"></path>
+                            </svg>
+                        </button>
+                        <hr class="divider_root__fowyl mainNavigation_hideDesktop__ZSVxP">
+                        <div class="stack_root__2_z26 stack_vertical__H6RKc stack_spacing-4__x_GVS mainNavigation_hideDesktop__ZSVxP">
+                            <div class="block_title__4jBCA">Наше приложение</div>
+                            <div class="app-links_root__P_w40"><a href="https://redirect.appmetrica.yandex.com/serve/1110077605903616076?utm_source=foodru-web&amp;utm_campaign=cn.website-app-promo-block&amp;utm_medium=referral&amp;am_sub1=utm_medium%3D(none)%26utm_source%3D(direct)%26utm_campaign%3D(not%20set)&amp;am_sub2=1771077743434926764&amp;am_sub3=ZH4Bw2nw0LFlP-VVCXJjAgA" rel="noopener noreferrer nofollow"
+                                                                  target="_blank"><img
+                                    alt="Google Play"
+                                    height="40" src="https://static.static-food-2.ru/_next/static/media/google-play.4e5be993.webp" width="135"></a><a href="https://redirect.appmetrica.yandex.com/serve/965962422928035242?utm_source=foodru-web&amp;utm_campaign=cn.website-app-promo-block&amp;utm_medium=referral&amp;am_sub1=utm_medium%3D(none)%26utm_source%3D(direct)%26utm_campaign%3D(not%20set)&amp;am_sub2=1771077743434926764&amp;am_sub3=ZH4Bw2nw0LFlP-VVCXJjAgA"
+                                                                                     rel="noopener noreferrer nofollow"
+                                                                                     target="_blank"><img
+                                    alt="App Store"
+                                    height="40" src="https://static.static-food-2.ru/_next/static/media/app-store.baa3405a.webp" width="120"></a><a href="https://redirect.appmetrica.yandex.com/serve/677732049209083034?utm_source=foodru-web&amp;utm_campaign=cn.website-app-promo-block&amp;utm_medium=referral&amp;am_sub1=utm_medium%3D(none)%26utm_source%3D(direct)%26utm_campaign%3D(not%20set)&amp;am_sub2=1771077743434926764&amp;am_sub3=ZH4Bw2nw0LFlP-VVCXJjAgA"
+                                                                                   rel="noopener noreferrer nofollow"
+                                                                                   target="_blank"><img
+                                    alt="AppGallery"
+                                    height="40" src="https://static.static-food-2.ru/_next/static/media/app-gallery.4cf4b945.webp" width="135"></a><a href="https://redirect.appmetrica.yandex.com/serve/1182135210343455641?utm_source=foodru-web&amp;utm_campaign=cn.website-app-promo-block&amp;utm_medium=referral&amp;am_sub1=utm_medium%3D(none)%26utm_source%3D(direct)%26utm_campaign%3D(not%20set)&amp;am_sub2=1771077743434926764&amp;am_sub3=ZH4Bw2nw0LFlP-VVCXJjAgA"
+                                                                                    rel="noopener noreferrer nofollow"
+                                                                                    target="_blank"><img
+                                    alt="RuStore"
+                                    height="40" src="https://static.static-food-2.ru/_next/static/media/rustore.058cd182.webp" width="120"></a></div>
+                        </div>
+                        <div class="stack_root__2_z26 stack_vertical__H6RKc stack_spacing-4__x_GVS mainNavigation_hideDesktop__ZSVxP">
+                            <div class="block_title__4jBCA">Мы в социальных сетях</div>
+                            <div class="social-links_root__nGzMj"><a href="https://vk.com/foodrumedia"
+                                                                     rel="noopener noreferrer nofollow"
+                                                                     target="_blank">
+                                <svg aria-label="Вконтакте" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="22" cy="22" fill="#241F20" r="22"></circle>
+                                    <path d="M23.412 31.698c-10.028 0-15.748-6.875-15.987-18.315h5.024c.165 8.397 3.868 11.954 6.801 12.687V13.383h4.73v7.242c2.897-.312 5.94-3.612 6.967-7.242h4.73c-.788 4.474-4.089 7.774-6.435 9.13 2.346 1.1 6.105 3.979 7.535 9.185H31.57c-1.118-3.483-3.905-6.178-7.59-6.545v6.545h-.568Z"
+                                          fill="#fff"></path>
+                                </svg>
+                            </a><a href="https://zen.yandex.ru/id/6077f06f3cf8821f573c8fa4" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Дзен" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 22C0 9.85 9.85 0 22 0s22 9.85 22 22-9.85 22-22 22S0 34.15 0 22Z"
+                                          fill="#241F20"></path>
+                                    <path clip-rule="evenodd" d="M21.555 0c-.104 9.051-.696 14.116-4.067 17.488C14.116 20.859 9.05 21.45 0 21.555v1.313c9.051.104 14.116.696 17.488 4.067 3.318 3.319 3.944 8.279 4.061 17.065h1.325c.117-8.786.743-13.746 4.061-17.065 3.319-3.318 8.279-3.944 17.065-4.061v-1.325c-8.786-.117-13.746-.743-17.065-4.061C23.564 14.116 22.972 9.05 22.868 0h-1.313Z"
+                                          fill="#fff"
+                                          fill-rule="evenodd"></path>
+                                </svg>
+                            </a><a href="https://www.youtube.com/c/videobonapp" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Youtube" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 22C0 9.85 9.85 0 22 0s22 9.85 22 22-9.85 22-22 22S0 34.15 0 22Z"
+                                          fill="#241F20"></path>
+                                    <path d="M33.243 16.567a2.98 2.98 0 0 0-2.075-2.13c-1.83-.503-9.168-.503-9.168-.503s-7.338 0-9.168.503a2.979 2.979 0 0 0-2.075 2.13c-.49 1.88-.49 5.8-.49 5.8s0 3.92.49 5.8a2.98 2.98 0 0 0 2.075 2.13C14.662 30.8 22 30.8 22 30.8s7.338 0 9.168-.503a2.98 2.98 0 0 0 2.075-2.13c.49-1.88.49-5.8.49-5.8s0-3.92-.49-5.8"
+                                          fill="#fff"></path>
+                                    <path d="M19.8 26.4v-7.334l5.866 3.667L19.8 26.4Z" fill="#241F20"></path>
+                                </svg>
+                            </a><a href="https://t.me/foodrumedia" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Telegram" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 22C0 9.85 9.85 0 22 0s22 9.85 22 22-9.85 22-22 22S0 34.15 0 22Z"
+                                          fill="#241F20"></path>
+                                    <path d="m19.78 24.734-.34 4.799c.487 0 .699-.21.952-.462l2.289-2.187 4.742 3.473c.87.485 1.482.23 1.717-.8l3.112-14.585.001-.001c.276-1.286-.465-1.789-1.312-1.473l-18.296 7.005c-1.249.484-1.23 1.18-.212 1.496l4.677 1.455 10.865-6.799c.512-.339.977-.151.594.187l-8.789 7.892Z"
+                                          fill="#fff"></path>
+                                </svg>
+                            </a><a href="https://ok.ru/group/60045009420353" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Одноклассники" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 22C0 9.85 9.85 0 22 0s22 9.85 22 22-9.85 22-22 22S0 34.15 0 22Z"
+                                          fill="#241F20"></path>
+                                    <path d="M22 21.883a7.741 7.741 0 0 0 5.505-2.273 7.775 7.775 0 0 0 2.272-5.505A7.74 7.74 0 0 0 27.505 8.6 7.741 7.741 0 0 0 22 6.328 7.741 7.741 0 0 0 16.495 8.6a7.741 7.741 0 0 0-2.273 5.505c0 2.155.863 4.095 2.273 5.505A7.823 7.823 0 0 0 22 21.883Zm-2.488-10.285A3.511 3.511 0 0 1 22 10.559c.98 0 1.861.392 2.488 1.039a3.511 3.511 0 0 1 1.038 2.487c0 .96-.392 1.862-1.038 2.488A3.511 3.511 0 0 1 22 17.613c-.98 0-1.861-.392-2.488-1.038a3.511 3.511 0 0 1-1.038-2.489c0-.96.392-1.84 1.038-2.487Z"
+                                          fill="#fff"></path>
+                                    <path d="m32.461 25.017-2.292-3.115c-.137-.176-.372-.196-.548-.059-2.155 1.842-4.8 3.017-7.64 3.017-2.841 0-5.486-1.195-7.64-3.017a.382.382 0 0 0-.55.059l-2.272 3.115a.363.363 0 0 0 .059.49c1.92 1.567 4.153 2.605 6.484 3.154l-4.819 8.482a.37.37 0 0 0 .333.53h4.721a.362.362 0 0 0 .333-.216L22 29.934l3.37 7.523a.362.362 0 0 0 .332.215h4.722c.274 0 .45-.294.313-.529l-4.819-8.482c2.331-.549 4.545-1.587 6.465-3.154.157-.118.176-.333.078-.49Z"
+                                          fill="#fff"></path>
+                                </svg>
+                            </a><a href="https://vb.me/foodrumedia_icon" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Viber" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0 22C0 9.85 9.85 0 22 0s22 9.85 22 22-9.85 22-22 22S0 34.15 0 22Z"
+                                          fill="#241F20"></path>
+                                    <g clip-path="url(#viber_svg__a)" fill="#fff">
+                                        <path d="M33.434 24.093c.722-6.077-.347-9.914-2.275-11.65h.001c-3.112-2.964-13.622-3.403-17.345.132-1.672 1.73-2.26 4.268-2.325 7.41-.065 3.143-.141 9.032 5.345 10.629h.005l-.005 2.44s-.037.987.595 1.186c.721.234 1.048-.225 3.294-2.907 3.755.326 6.64-.42 6.967-.53.758-.254 5.05-.821 5.743-6.71Zm-12.34 5.524s-2.377 2.963-3.116 3.733c-.242.25-.507.227-.503-.27 0-.325.018-4.05.018-4.05-4.652-1.332-4.377-6.346-4.327-8.97.05-2.623.53-4.772 1.946-6.219 3.266-3.063 12.48-2.378 14.828-.171 2.87 2.544 1.848 9.732 1.854 9.977-.59 4.915-4.067 5.226-4.706 5.44-.273.09-2.81.742-5.994.53Z"></path>
+                                        <path d="M22.408 14.417c-.388 0-.388.605 0 .61 3.012.023 5.493 2.123 5.52 5.974 0 .406.595.401.59-.005-.033-4.15-2.742-6.556-6.11-6.579Z"></path>
+                                        <path d="M26.37 20.363c-.009.402.585.42.59.014.05-2.288-1.36-4.172-4.012-4.371-.388-.028-.429.582-.041.61 2.299.174 3.51 1.744 3.464 3.747Zm-.635 2.603c-.498-.289-1.005-.11-1.215.174l-.439.568c-.223.288-.639.25-.639.25-3.04-.804-3.852-3.984-3.852-3.984s-.038-.431.24-.662l.55-.454c.274-.218.447-.742.168-1.257-.746-1.348-1.248-1.813-1.503-2.17-.268-.336-.671-.412-1.09-.185h-.01c-.872.51-1.827 1.465-1.522 2.449.522 1.036 1.48 4.34 4.533 6.838 1.435 1.18 3.706 2.39 4.67 2.67l.01.014c.95.317 1.873-.676 2.366-1.574v-.007c.219-.435.146-.846-.173-1.116-.567-.552-1.422-1.162-2.094-1.554Z"></path>
+                                        <path d="M23.364 18.256c.97.057 1.44.563 1.49 1.603.018.406.608.378.59-.029-.065-1.357-.773-2.113-2.048-2.184-.388-.023-.424.587-.032.61Z"></path>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="viber_svg__a">
+                                            <path d="M0 0h24.202v24.202H0z" fill="#fff"
+                                                  transform="translate(10.084 10.084)"></path>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </a><a href="https://www.pinterest.ru/foodrumedia/" rel="noopener noreferrer nofollow"
+                                   target="_blank">
+                                <svg aria-label="Pinterest" class="social-link_icon__X5kDe" fill="none" height="44"
+                                     role="img" width="44" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.002.001C9.85.001 0 9.851 0 21.998c0 9.01 5.416 16.749 13.17 20.151-.066-1.537-.015-3.38.379-5.05.425-1.787 2.834-11.99 2.834-11.99s-.702-1.404-.702-3.479c0-3.261 1.889-5.695 4.24-5.695 2.003 0 2.968 1.504 2.968 3.302 0 2.01-1.281 5.021-1.94 7.807-.551 2.334 1.17 4.238 3.47 4.238 4.169 0 6.977-5.355 6.977-11.697 0-4.82-3.248-8.43-9.155-8.43-6.675 0-10.83 4.977-10.83 10.535 0 1.918.563 3.268 1.45 4.314.406.482.463.676.314 1.227-.105.405-.345 1.38-.448 1.765-.146.558-.596.756-1.101.552-3.074-1.257-4.503-4.62-4.503-8.405 0-6.25 5.27-13.742 15.72-13.742 8.401 0 13.932 6.076 13.932 12.6 0 8.63-4.8 15.08-11.874 15.08-2.375 0-4.609-1.286-5.374-2.744 0 0-1.278 5.07-1.546 6.047-.468 1.695-1.381 3.392-2.215 4.714a22 22 0 0 0 6.236.901C34.152 44 44 34.15 44 21.998 44 9.85 34.152.001 22.002.001Z"
+                                          fill="#241F20"></path>
+                                </svg>
+                            </a></div>
+                        </div>
+                        <hr class="divider_root__fowyl">
+                        <div class="copyright_root__9v_Xg">©<!-- --> 2026<!-- --> , Food.ru Любое использование
+                            контента без письменного разрешения Food.ru запрещено. Возрастное ограничение 16+
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="grid_col__GAj_L new_main_content_col">
+            <div class="main_content_wrapper">
+                
+                <div class="hero_section">
+                    <div class="hero_text_wrap">
+                        <h1 class="hero_title">Меню на неделю</h1>
+                        <div class="hero_subtitle">21 рецепт, ~4 250 ₽</div>
+                    </div>
+                </div>
+
+                <div class="recipes_row">
+                    <div class="recipe_card">
+                        <div class="recipe_card_text">
+                            <div class="recipe_card_meta">ПН - ЗАВТРАК</div>
+                            <div class="recipe_card_title">Овсянка с ягодами</div>
+                        </div>
+                        <img class="recipe_card_image" src="photos/oatmeal_berries_1777400142009.png" alt="Овсянка с ягодами">
+                    </div>
+                    <div class="recipe_card">
+                        <div class="recipe_card_text">
+                            <div class="recipe_card_meta">ПН - ОБЕД</div>
+                            <div class="recipe_card_title">Куриный суп</div>
+                        </div>
+                        <img class="recipe_card_image" src="photos/chicken_soup_1777400162073.png" alt="Куриный суп">
+                    </div>
+                    <div class="recipe_card">
+                        <div class="recipe_card_text">
+                            <div class="recipe_card_meta">ПН - УЖИН</div>
+                            <div class="recipe_card_title">Паста с курицей</div>
+                        </div>
+                        <img class="recipe_card_image" src="photos/chicken_pasta_1777400175055.png" alt="Паста с курицей">
+                    </div>
+                </div>
+
+                <div class="action_buttons_wrap">
+                    <a href="#" class="btn_open_menu">Открыть меню &rarr;</a>
+                    <button class="btn_settings">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                        Настроить
+                    </button>
+                </div>
+
+                <div class="mini_survey_block">
+                    <div class="mini_survey_icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                    </div>
+                    <div class="mini_survey_content">
+                        <div class="mini_survey_meta">Мини-опрос · 30 сек</div>
+                        <div class="mini_survey_title">Подберём меню под вас за 30 секунд</div>
+                        <p class="mini_survey_desc">Ответьте на пару вопросов — уберём то, что не подходит, и добавим любимое.</p>
+                    </div>
+                    <button class="btn_take_survey">Пройти</button>
+                </div>
+            </div> <!-- Closes main_content_wrapper -->
+
+            <div class="survey_step_wrapper">
+                    <div class="survey_header">
+                        <button class="survey_back_btn" id="surveyBackBtn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                        </button>
+                        <div class="survey_progress_wrap">
+                            <div class="survey_progress_bar">
+                                <div class="survey_progress_fill"></div>
+                            </div>
+                            <div class="survey_progress_text">1/2</div>
+                        </div>
+                    </div>
+
+                    <div class="survey_title_row">
+                        <h2 class="survey_title">Какие кухни вам нравятся?</h2>
+                        <div class="survey_search_wrap">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="text" class="survey_search_input" placeholder="Поиск кухни...">
+                        </div>
+                    </div>
+
+                    <div class="cuisine_grid" id="cuisineGrid">
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_russian_1777401418453.png" alt="Русская">
+                            <div class="cuisine_card_title">Русская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_italian_1777401431686.png" alt="Итальянская">
+                            <div class="cuisine_card_title">Итальянская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_asian_1777401445823.png" alt="Азиатская">
+                            <div class="cuisine_card_title">Азиатская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_georgian_1777401460849.png" alt="Грузинская">
+                            <div class="cuisine_card_title">Грузинская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_french_1777401476239.png" alt="Французская">
+                            <div class="cuisine_card_title">Французская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_mexican_1777401490850.png" alt="Мексиканская">
+                            <div class="cuisine_card_title">Мексиканская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_japanese_1777401505076.png" alt="Японская">
+                            <div class="cuisine_card_title">Японская</div>
+                        </div>
+                        <div class="cuisine_card">
+                            <img src="photos/cuisine_indian_1777401519824.png" alt="Индийская">
+                            <div class="cuisine_card_title">Индийская</div>
+                        </div>
+                    </div>
+
+                    <div class="survey_footer">
+                        <button class="btn_survey_continue" id="surveyContinueBtn">Далее &rarr;</button>
+                    </div>
+                </div>
+
+                <div class="survey_step_2_wrapper">
+                    <div class="survey_header">
+                        <button class="survey_back_btn" id="surveyBackBtn2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                        </button>
+                        <div class="survey_progress_wrap">
+                            <div class="survey_progress_bar">
+                                <div class="survey_progress_fill" style="width: 100%;"></div>
+                            </div>
+                            <div class="survey_progress_text">2/2</div>
+                        </div>
+                    </div>
+
+                    <div class="survey_title_row" style="margin-bottom: 8px;">
+                        <h2 class="survey_title">Что исключить из рациона?</h2>
+                    </div>
+                    <div class="survey_subtitle" style="color: #666; margin-bottom: 32px; font-size: 16px;">Нажмите, чтобы исключить. Можно и пропустить.</div>
+
+                    <div class="exclude_grid" id="excludeGrid">
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/глютен.png" alt="Глютен"></div>
+                            <div class="exclude_card_title">Глютен</div>
+                        </div>
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/лактоза.png" alt="Лактоза"></div>
+                            <div class="exclude_card_title">Лактоза</div>
+                        </div>
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/Мясо.png" alt="Мясо"></div>
+                            <div class="exclude_card_title">Мясо</div>
+                        </div>
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/Рыба.png" alt="Морепродукты"></div>
+                            <div class="exclude_card_title">Морепродукты</div>
+                        </div>
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/Яйца.png" alt="Яйца"></div>
+                            <div class="exclude_card_title">Яйца</div>
+                        </div>
+                        <div class="exclude_card">
+                            <div class="exclude_icon"><img src="photos/Орехи.png" alt="Орехи"></div>
+                            <div class="exclude_card_title">Орехи</div>
+                        </div>
+                    </div>
+
+                    <div class="custom_exclude_wrap">
+                        <div class="custom_exclude_label">Свой продукт или аллерген</div>
+                        <div class="custom_exclude_input_row">
+                            <input type="text" class="custom_exclude_input" placeholder="Например, кинза...">
+                            <button class="btn_add_custom">+ Добавить</button>
+                        </div>
+                        <div class="custom_exclude_tags" id="customExcludeTags"></div>
+                    </div>
+
+                    <div class="survey_footer" style="justify-content: center; margin-top: 40px;">
+                        <button class="btn_survey_continue active" style="max-width: 320px;" id="surveyFinishBtn">Сгенерировать меню &rarr;</button>
+                    </div>
+                </div>
+
+                <div class="generated_menu_wrapper">
+                    <!-- Hero Banner -->
+                    <div class="gm_banner">
+                        <img src="photos/banner_salad_1777400127315.png" alt="Меню на неделю">
+                        <div class="gm_banner_content">
+                            <div class="gm_banner_title">Меню на неделю</div>
+                            <div class="gm_banner_subtitle">21 рецепт, ~4 250 ₽</div>
+                        </div>
+                    </div>
+
+                    <!-- Info Box -->
+                    <div class="gm_info_box">
+                        <div class="gm_info_text">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#398829" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                            <div class="gm_info_text_inner">
+                                <h3>Меню персонализировано</h3>
+                                <p>На основе ваших предпочтений. Можно уточнить в любой момент.</p>
+                            </div>
+                        </div>
+                        <button class="gm_info_btn" id="openSettingsBtn">Настроить</button>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="gm_description">
+                        Мы собрали для вас разнообразное и полезное меню на неделю. Подстройте его под себя — замените блюда, исключите ненужные продукты или поставьте день без готовки.
+                    </div>
+
+
+                    <!-- Grid -->
+                    <div class="gm_grid_wrapper">
+                        <div class="gm_grid_header">
+                            <div></div>
+                            <div>ЗАВТРАК</div>
+                            <div>ОБЕД</div>
+                            <div>УЖИН</div>
+                        </div>
+
+                        <!-- Row 1: Mon -->
+                        <div class="gm_grid_row">
+                            <div class="gm_day_label">Пн</div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Овсянка с ягодами</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 15 мин</div>
+                                </div>
+                                <img src="photos/oatmeal_berries_1777400142009.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Куриный суп с лапшой</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 40 мин</div>
+                                </div>
+                                <img src="photos/chicken_soup_1777400162073.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Паста с курицей</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 25 мин</div>
+                                </div>
+                                <img src="photos/chicken_pasta_1777400175055.png" class="gm_meal_photo" alt="">
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Tue -->
+                        <div class="gm_grid_row">
+                            <div class="gm_day_label">Вт</div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Творожная запеканка</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 35 мин</div>
+                                </div>
+                                <img src="photos/cottage_casserole_1777400189768.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Гречка с грибами</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 30 мин</div>
+                                </div>
+                                <img src="photos/buckwheat_mushrooms_1777455424391.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card yellow_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">БЕЗ ГОТОВКИ</div>
+                                    <div class="gm_meal_subtitle" style="font-size: 12px; line-height: 1.3;">Готовый ужин из Пятерочки или Перекрестка</div>
+                                </div>
+                                <img src="photos/pyaterochka_ready_meal_russian_text_1777456148805.png" class="gm_meal_photo" alt="">
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Wed -->
+                        <div class="gm_grid_row">
+                            <div class="gm_day_label">Ср</div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Сырники</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 20 мин</div>
+                                </div>
+                                <img src="photos/syrniki_breakfast_1777455437365.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Борщ</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 60 мин</div>
+                                </div>
+                                <img src="photos/borscht_soup_1777455454017.png" class="gm_meal_photo" alt="">
+                            </div>
+                            <div class="gm_meal_card">
+                                <div class="gm_swap_icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                </div>
+                                <div class="gm_meal_info">
+                                    <div class="gm_meal_title">Запечённая рыба</div>
+                                    <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 35 мин</div>
+                                </div>
+                                <img src="photos/baked_fish_dinner_1777455468531.png" class="gm_meal_photo" alt="">
+                            </div>
+                        </div>
+
+                        <div class="gm_extra_rows">
+                            <!-- Row 4: Thu -->
+                            <div class="gm_grid_row">
+                                <div class="gm_day_label">Чт</div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Рисовая каша</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 15 мин</div>
+                                    </div>
+                                    <img src="photos/oatmeal_berries_1777400142009.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Тефтели с пюре</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 40 мин</div>
+                                    </div>
+                                    <img src="photos/meatballs_puree_lunch_1777456565692.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Салат Цезарь</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 20 мин</div>
+                                    </div>
+                                    <img src="photos/banner_salad_1777400127315.png" class="gm_meal_photo" alt="">
+                                </div>
+                            </div>
+
+                            <!-- Row 5: Fri -->
+                            <div class="gm_grid_row">
+                                <div class="gm_day_label">Пт</div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Яичница с беконом</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 10 мин</div>
+                                    </div>
+                                    <img src="photos/chicken_pasta_1777400175055.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Тыквенный суп</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 35 мин</div>
+                                    </div>
+                                    <img src="photos/pumpkin_soup_lunch_1777456536454.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Стейк лосося</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 25 мин</div>
+                                    </div>
+                                    <img src="photos/salmon_steak_dinner_1777456520970.png" class="gm_meal_photo" alt="">
+                                </div>
+                            </div>
+
+                            <!-- Row 6: Sat -->
+                            <div class="gm_grid_row">
+                                <div class="gm_day_label">Сб</div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Панкейки</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 20 мин</div>
+                                    </div>
+                                    <img src="photos/pancakes_syrup_breakfast_1777456550357.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Лазанья</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 50 мин</div>
+                                    </div>
+                                    <img src="photos/chicken_pasta_1777400175055.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card yellow_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">БЕЗ ГОТОВКИ</div>
+                                        <div class="gm_meal_subtitle" style="font-size: 12px; line-height: 1.3;">Готовый ужин из Пятерочки или Перекрестка</div>
+                                    </div>
+                                    <img src="photos/pyaterochka_ready_meal_russian_text_1777456148805.png" class="gm_meal_photo" alt="">
+                                </div>
+                            </div>
+
+                            <!-- Row 7: Sun -->
+                            <div class="gm_grid_row">
+                                <div class="gm_day_label">Вс</div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Сырники</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 20 мин</div>
+                                    </div>
+                                    <img src="photos/syrniki_breakfast_1777455437365.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Курица с овощами</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 45 мин</div>
+                                    </div>
+                                    <img src="photos/chicken_soup_1777400162073.png" class="gm_meal_photo" alt="">
+                                </div>
+                                <div class="gm_meal_card">
+                                    <div class="gm_swap_icon">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
+                                    </div>
+                                    <div class="gm_meal_info">
+                                        <div class="gm_meal_title">Творог с медом</div>
+                                        <div class="gm_meal_time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 5 мин</div>
+                                    </div>
+                                    <img src="photos/cottage_casserole_1777400189768.png" class="gm_meal_photo" alt="">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gm_load_more" id="gmLoadMoreBtn">
+                            &darr; еще 4 дня
+                        </div>
+                        <div class="gm_hide_more" id="gmHideMoreBtn">
+                            &uarr; скрыть
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings_menu_wrapper">
+                    <div class="sm_header">
+                        <div class="sm_title">Настройки меню</div>
+                        <div class="sm_status">Сохранено</div>
+                    </div>
+
+                    <div class="sm_section_title">Динамический бюджет</div>
+                    <div class="sm_budget_grid">
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Пн</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="800">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Чт</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="700">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Вт</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="750">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Пт</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="800">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Ср</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="850">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                        <div class="sm_budget_row">
+                            <div class="sm_budget_day">Вс</div>
+                            <div class="sm_budget_input_wrap">
+                                <input type="number" class="sm_budget_input" value="800">
+                                <span class="sm_budget_currency">₽</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sm_total_budget">Общий бюджет на неделю: 5 650 ₽</div>
+
+                    <div class="sm_section_title">Режим рекомендаций</div>
+                    <div class="sm_recom_wrap">
+                        <div class="sm_recom_btn sm_simple_btn_js">
+                            <div class="sm_recom_title">Новое</div>
+                            <div class="sm_recom_subtitle">Рискуем</div>
+                        </div>
+                        <div class="sm_recom_btn sm_simple_btn_js active">
+                            <div class="sm_recom_title">Среднее</div>
+                            <div class="sm_recom_subtitle">Микс</div>
+                        </div>
+                        <div class="sm_recom_btn sm_simple_btn_js">
+                            <div class="sm_recom_title">Привычное</div>
+                            <div class="sm_recom_subtitle">Знакомое</div>
+                        </div>
+                    </div>
+
+                    <div class="sm_section_title">Стоп-лист</div>
+                    <div class="sm_stop_tags">
+                        <div class="sm_stop_tag">Орехи <span class="sm_stop_tag_remove">✕</span></div>
+                        <div class="sm_stop_tag">Глютен <span class="sm_stop_tag_remove">✕</span></div>
+                    </div>
+                    <div class="sm_stop_input_row">
+                        <input type="text" class="sm_stop_input" placeholder="Введите ингредиент...">
+                        <button class="sm_stop_add_btn">+</button>
+                    </div>
+
+                    <div class="sm_section_title">Приёмов в день</div>
+                    <div class="sm_btn_row">
+                        <button class="sm_simple_btn sm_simple_btn_js">1</button>
+                        <button class="sm_simple_btn sm_simple_btn_js">2</button>
+                        <button class="sm_simple_btn sm_simple_btn_js active">3</button>
+                        <button class="sm_simple_btn sm_simple_btn_js">4</button>
+                        <button class="sm_simple_btn sm_simple_btn_js">5+</button>
+                    </div>
+                    <div class="sm_checkbox_row sm_check_js">
+                        <div class="sm_checkbox"></div>
+                        <div class="sm_checkbox_text">Добавить перекусы</div>
+                    </div>
+
+                    <div class="sm_section_title">Порций</div>
+                    <div class="sm_btn_row">
+                        <button class="sm_simple_btn sm_simple_btn_js">1</button>
+                        <button class="sm_simple_btn sm_simple_btn_js">2</button>
+                        <button class="sm_simple_btn sm_simple_btn_js active">4</button>
+                        <button class="sm_simple_btn sm_simple_btn_js">5+</button>
+                    </div>
+
+                    <div class="sm_section_title">Дни без готовки</div>
+                    <div class="sm_day_btn_row">
+                        <div class="sm_day_btn sm_day_js">Пн</div>
+                        <div class="sm_day_btn sm_day_js active">Вт</div>
+                        <div class="sm_day_btn sm_day_js">Ср</div>
+                        <div class="sm_day_btn sm_day_js">Чт</div>
+                        <div class="sm_day_btn sm_day_js">Пт</div>
+                        <div class="sm_day_btn sm_day_js active">Сб</div>
+                        <div class="sm_day_btn sm_day_js">Вс</div>
+                    </div>
+
+                    <button class="sm_submit_btn" id="applySettingsBtn">Применить настройки</button>
+                </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const mainContent = document.querySelector('.main_content_wrapper');
+    const surveyStep1 = document.querySelector('.survey_step_wrapper');
+    const surveyStep2 = document.querySelector('.survey_step_2_wrapper');
+    const generatedMenu = document.querySelector('.generated_menu_wrapper');
+    const settingsMenu = document.querySelector('.settings_menu_wrapper');
+    
+    // Buttons
+    const openBtn = document.querySelector('.btn_take_survey');
+    const backBtn1 = document.getElementById('surveyBackBtn');
+    const continueBtn1 = document.getElementById('surveyContinueBtn');
+    const backBtn2 = document.getElementById('surveyBackBtn2');
+    const finishBtn = document.getElementById('surveyFinishBtn');
+    const openSettingsBtn = document.getElementById('openSettingsBtn');
+    const applySettingsBtn = document.getElementById('applySettingsBtn');
+    const openMenuLandingBtn = document.querySelector('.btn_open_menu');
+    const settingsLandingBtn = document.querySelector('.btn_settings');
+    const gmLoadMoreBtn = document.getElementById('gmLoadMoreBtn');
+    const gmHideMoreBtn = document.getElementById('gmHideMoreBtn');
+    const gmWrapper = document.querySelector('.generated_menu_wrapper');
+    
+    // Cards
+    const cards1 = document.querySelectorAll('.cuisine_card');
+    const cards2 = document.querySelectorAll('.exclude_card');
+
+    // Switch to step 1
+    openBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        mainContent.style.display = 'none';
+        surveyStep1.style.display = 'block';
+        surveyStep2.style.display = 'none';
+        generatedMenu.style.display = 'none';
+        settingsMenu.style.display = 'none';
+    });
+
+    // Back to main from step 1
+    backBtn1.addEventListener('click', () => {
+        surveyStep1.style.display = 'none';
+        mainContent.style.display = 'block';
+    });
+
+    // Continue to step 2
+    continueBtn1.addEventListener('click', () => {
+        surveyStep1.style.display = 'none';
+        surveyStep2.style.display = 'block';
+    });
+
+    // Back to step 1 from step 2
+    backBtn2.addEventListener('click', () => {
+        surveyStep2.style.display = 'none';
+        surveyStep1.style.display = 'block';
+    });
+
+    // Finish survey
+    finishBtn.addEventListener('click', () => {
+        surveyStep2.style.display = 'none';
+        generatedMenu.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Open settings
+    openSettingsBtn.addEventListener('click', () => {
+        generatedMenu.style.display = 'none';
+        settingsMenu.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Apply settings
+    applySettingsBtn.addEventListener('click', () => {
+        settingsMenu.style.display = 'none';
+        generatedMenu.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Landing page buttons
+    if (openMenuLandingBtn) {
+        openMenuLandingBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            mainContent.style.display = 'none';
+            generatedMenu.style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    if (settingsLandingBtn) {
+        settingsLandingBtn.addEventListener('click', () => {
+            mainContent.style.display = 'none';
+            settingsMenu.style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    if (gmLoadMoreBtn) {
+        gmLoadMoreBtn.addEventListener('click', () => {
+            gmWrapper.classList.add('expanded');
+        });
+    }
+
+    if (gmHideMoreBtn) {
+        gmHideMoreBtn.addEventListener('click', () => {
+            gmWrapper.classList.remove('expanded');
+            setTimeout(() => {
+                const infoBox = document.querySelector('.gm_info_box');
+                if (infoBox) {
+                    window.scrollTo({ top: infoBox.offsetTop - 20, behavior: 'smooth' });
+                }
+            }, 100); // Small delay to let the animation start
+        });
+    }
+
+    // UI Interactions for settings
+    const simpleBtns = document.querySelectorAll('.sm_simple_btn_js');
+    simpleBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            // Very simple single selection per row
+            const parent = btn.parentElement;
+            parent.querySelectorAll('.sm_simple_btn_js').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        });
+    });
+
+    const dayBtns = document.querySelectorAll('.sm_day_js');
+    dayBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            btn.classList.toggle('active');
+        });
+    });
+
+    const checkBtns = document.querySelectorAll('.sm_check_js');
+    checkBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const check = btn.querySelector('.sm_checkbox');
+            check.classList.toggle('checked');
+            if(check.classList.contains('checked')){
+                check.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+            } else {
+                check.innerHTML = '';
+            }
+        });
+    });
+
+    // Card selection Step 1
+    cards1.forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('selected');
+            const hasSelected = document.querySelectorAll('.cuisine_card.selected').length > 0;
+            if (hasSelected) {
+                continueBtn1.classList.add('active');
+            } else {
+                continueBtn1.classList.remove('active');
+            }
+        });
+    });
+
+    // Card selection Step 2
+    cards2.forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('selected');
+        });
+    });
+
+    // Custom tag logic
+    const customInput = document.querySelector('.custom_exclude_input');
+    const addCustomBtn = document.querySelector('.btn_add_custom');
+    const customTagsWrap = document.getElementById('customExcludeTags');
+
+    const addTag = () => {
+        const val = customInput.value.trim();
+        if (val) {
+            const tag = document.createElement('div');
+            tag.className = 'custom_tag';
+            tag.innerHTML = `
+                ${val}
+                <div class="custom_tag_remove">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </div>
+            `;
+            tag.querySelector('.custom_tag_remove').addEventListener('click', () => tag.remove());
+            customTagsWrap.appendChild(tag);
+            customInput.value = '';
+        }
+    };
+
+    addCustomBtn.addEventListener('click', addTag);
+    customInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') addTag();
+    });
+});
+</script>
+
+</body>
+</html>
