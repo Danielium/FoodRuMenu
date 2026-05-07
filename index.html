@@ -38,7 +38,102 @@
     <link data-n-g="" href="https://static.static-food-2.ru/_next/static/css/6ad1d24a9bfe6167.css" rel="stylesheet">
     <link as="style" href="https://static.static-food-2.ru/_next/static/css/ddaa0e7363be05ac.css" rel="preload">
     <link data-n-p="" href="https://static.static-food-2.ru/_next/static/css/ddaa0e7363be05ac.css" rel="stylesheet">
+
     <style>
+        /* --- Изолированные стили для блока X5ID --- */
+        #x5idAuthWrapper {
+            display: none; /* В JS меняется на flex */
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(5px);
+            z-index: 999999;
+            align-items: center;
+            justify-content: center;
+        }
+        .auth-content {
+            width: 100%;
+            max-width: 420px;
+            background: #fff;
+            border-radius: 24px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            padding: 32px;
+            font-family: Arial, sans-serif;
+            margin: auto; /* Железобетонная центровка */
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        }
+
+        .auth-content .title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #251F20;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        .auth-content .label {
+            display: block;
+            font-size: 14px;
+            color: #6C737D;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+        .auth-content .input {
+            width: 100%;
+            height: 56px;
+            border: 1px solid #D1D5DB;
+            border-radius: 12px;
+            padding: 0 16px;
+            font-size: 16px;
+            color: #251F20;
+            box-sizing: border-box;
+            margin-bottom: 24px;
+            transition: border-color 0.2s;
+        }
+        .auth-content .input:focus {
+            border-color: #5FAF2D;
+            outline: none;
+        }
+        .auth-content .submit-button {
+            width: 100%;
+            height: 56px;
+            background: #5FAF2D;
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .auth-content .submit-button:hover {
+            opacity: 0.9;
+        }
+        .auth-content #about-x5id-button {
+            background: transparent;
+            border: none;
+            color: #6C737D;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 0;
+            margin-top: 16px;
+            text-align: left;
+        }
+        .auth-content #close-x5-button {
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .auth-content #close-x5-button:hover {
+            opacity: 0.6;
+        }
         .grid_container__JBmS8 {
             max-width: 1200px;
             margin: 0 auto;
@@ -775,19 +870,19 @@
             z-index: 3;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
         }
-        .gm_meal_card.yellow_card {
-            background: #FFD400;
+        .gm_meal_card.nocook_card {
+            background: #FAF6F2;
+            border: 2px solid #FFD400;
         }
-        .gm_meal_card.yellow_card .gm_meal_title {
-            text-transform: uppercase;
-            font-size: 13px;
+        .gm_meal_card.nocook_card .gm_meal_title {
+            font-size: 15px;
             color: #1A1A1A;
-            margin-bottom: 4px;
+            margin-bottom: 8px;
         }
-        .gm_meal_card.yellow_card .gm_meal_subtitle {
-            font-size: 14px;
-            color: #1A1A1A;
-            font-weight: 500;
+        .gm_meal_card.nocook_card .gm_meal_subtitle {
+            font-size: 12px;
+            color: #888;
+            font-weight: 400;
             line-height: 1.3;
         }
         .gm_load_more {
@@ -1108,6 +1203,65 @@
         .sm_submit_btn:hover {
             background: #DFD5C8;
         }
+        /* Плавающая кнопка корзины (FAB) */
+        .fab_cart {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 64px;
+            height: 64px;
+            background: #398829;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(57,136,41,0.4);
+            cursor: pointer;
+            z-index: 900;
+            transition: transform 0.2s;
+            color: #fff;
+        }
+        .fab_cart:hover {
+            transform: scale(1.05);
+        }
+        .fab_cart_badge {
+            position: absolute;
+            top: -5px;
+            right: -10px;
+            background: #FFD400;
+            color: #1A1A1A;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* Выезжающая панель (Drawer) Списка покупок */
+        .sl_overlay {
+            position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.4);
+            z-index: 1000000; display: none;
+        }
+        .sl_drawer {
+            position: fixed; top: 0; right: -100%;
+            width: 100%; max-width: 450px; height: 100vh;
+            background: #fff; z-index: 1000001;
+            transition: right 0.3s ease;
+            display: flex; flex-direction: column;
+        }
+        .sl_drawer.active { right: 0; }
+        .sl_header { padding: 24px; border-bottom: 1px solid #EBEBEB; display: flex; justify-content: space-between; align-items: center; }
+        .sl_content { flex: 1; overflow-y: auto; padding: 24px; }
+        .sl_promo { background: #eff6eb; padding: 12px; border-radius: 10px; font-size: 13px; color: #2e6b21; margin-bottom: 20px; }
+        .sl_item { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #f4f4f4; cursor: pointer; }
+        .sl_checkbox { width: 22px; height: 22px; border: 2px solid #ccc; border-radius: 6px; flex-shrink: 0; }
+        .sl_item.checked .sl_checkbox { background: #398829; border-color: #398829; position: relative; }
+        .sl_item.checked .sl_checkbox::after { content: '✓'; color: #fff; position: absolute; left: 4px; top: -2px; font-size: 14px; }
+        .sl_item_name { font-size: 15px; font-weight: 500; }
+        .sl_item_desc { font-size: 12px; color: #999; }
+        .sl_footer { padding: 24px; border-top: 1px solid #EBEBEB; }
+        .btn_final_buy { width: 100%; background: #1A1A1A; color: #fff; padding: 18px; border-radius: 12px; font-weight: 600; cursor: pointer; border: none; }
     </style>
     <noscript data-n-css=""></noscript>
 </head>
@@ -1230,7 +1384,7 @@
                             <button aria-label="Корзина" class="cart_cartWrapper__cDmoN">
                                 <svg fill="none" height="19" role="presentation" width="20"
                                      xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M7.525.142a.474.474 0 0 0-.7.025l-3.8 4.025H2.45A2.45 2.45 0 0 0 0 6.667a2.475 2.475 0 0 0 1.55 2.275l1.175 7.274a2.5 2.5 0 0 0 2.475 2.1h9.6a2.5 2.5 0 0 0 2.475-2.1l1.175-7.274A2.476 2.476 0 0 0 20 6.667a2.45 2.45 0 0 0-2.45-2.475h-.325l-3.8-4.025a.474.474 0 0 0-.7-.025.476.476 0 0 0-.025.7l3.15 3.35H4.4L7.55.842a.475.475 0 0 0-.025-.7Zm-4.45 12h2.3l.225 2H3.4l-.325-2Zm3.3 0H9.5v2H6.6l-.225-2Zm3.125 3v2.174H6.95l-.25-2.175h2.8Zm1 0H2.3l-.25 2.174H10.5v-2.175Zm0-1v-2h2.625l-.225 2h-2.4Zm3.625-2h2.8l-.325 2h-2.7l.225-2Zm.1-1 .225-2.025h2.95l-.325 2.024h-2.85Zm-1 0H10.5V9.117h2.95l-.225 2.025Zm-3.725 0H6.275L6.05 9.117H9.5v2.024ZM5.05 9.117l.225 2.024h-2.35L2.6 9.117h2.45Zm-1.325 6.95-.15-.925H5.7l.25 2.174H5.2a1.474 1.474 0 0 1-1.475-1.25Zm11.075 1.25h-1.25l.25-2.175h2.625l-.15.924a1.474 1.474 0 0 1-1.475 1.25ZM19 6.666a1.45 1.45 0 0 1-1.45 1.45H2.45A1.45 1.45 0 0 1 1 6.667a1.476 1.476 0 0 1 1.45-1.475h15.1A1.474 1.474 0 0 1 19 6.667Z"
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.525.142a.474.474 0 0 0-.7.025l-3.8 4.025H2.45A2.45 2.45 0 0 0 0 6.667a2.475 2.475 0 0 0 1.55 2.275l1.175 7.274a2.5 2.5 0 0 0 2.475 2.1h9.6a2.5 2.5 0 0 0 2.475-2.1l1.175-7.274A2.476 2.476 0 0 0 20 6.667a2.45 2.45 0 0 0-2.45-2.475h-.325l-3.8-4.025a.474.474 0 0 0-.7-.025.476.476 0 0 0-.025.7l3.15 3.35H4.4L7.55.842a.475.475 0 0 0-.025-.7Zm-4.45 12h2.3l.225 2H3.4l-.325-2Zm3.3 0H9.5v2H6.6l-.225-2Zm3.125 3v2.174H6.95l-.25-2.175h2.8Zm1 0H2.3l-.25 2.174H10.5v-2.175Zm0-1v-2h2.625l-.225 2h-2.4Zm3.625-2h2.8l-.325 2h-2.7l.225-2Zm.1-1 .225-2.025h2.95l-.325 2.024h-2.85Zm-1 0H10.5V9.117h2.95l-.225 2.025Zm-3.725 0H6.275L6.05 9.117H9.5v2.024ZM5.05 9.117l.225 2.024h-2.35L2.6 9.117h2.45Zm-1.325 6.95-.15-.925H5.7l.25 2.174H5.2a1.474 1.474 0 0 1-1.475-1.25Zm11.075 1.25h-1.25l.25-2.175h2.625l-.15.924a1.474 1.474 0 0 1-1.475 1.25ZM19 6.666a1.45 1.45 0 0 1-1.45 1.45H2.45A1.45 1.45 0 0 1 1 6.667a1.476 1.476 0 0 1 1.45-1.475h15.1A1.474 1.474 0 0 1 19 6.667Z"
                                           fill="#241F20"></path>
                                 </svg>
                             </button>
@@ -2159,6 +2313,51 @@
                 </div>
             </div> <!-- Closes main_content_wrapper -->
 
+            <!-- Кнопка корзины теперь внутри сгенерированного меню -->
+
+            <!-- Панель списка покупок -->
+            <div class="sl_overlay" id="slOverlay"></div>
+            <div class="sl_drawer" id="slDrawer">
+                <div class="sl_header">
+                    <div>
+                        <h2 style="margin:0; font-size: 20px;">Список покупок</h2>
+                    </div>
+                    <div id="closeSl" style="cursor:pointer; font-size:24px;">✕</div>
+                </div>
+                <div class="sl_content">
+                    <!-- Мясо и птица -->
+                    <h3 style="font-size: 14px; color: #666; margin: 0 0 8px 0; text-transform: uppercase;">Мясо и птица</h3>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Филе куриное грудки</div><div class="sl_item_desc">1 кг • Петелинка</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Фарш говяжий</div><div class="sl_item_desc">400 г • Мираторг</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Котлета по-киевски (готовая)</div><div class="sl_item_desc">2 шт • Пятёрочка Кафе</div></div></div>
+                    
+                    <!-- Овощи и фрукты -->
+                    <h3 style="font-size: 14px; color: #666; margin: 24px 0 8px 0; text-transform: uppercase;">Овощи и зелень</h3>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Помидоры Черри</div><div class="sl_item_desc">250 г • Global Village</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Картофель свежий</div><div class="sl_item_desc">1.5 кг • Фасованный</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Лук репчатый</div><div class="sl_item_desc">500 г • Свежий урожай</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Морковь мытая</div><div class="sl_item_desc">500 г • Global Village</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Шампиньоны свежие</div><div class="sl_item_desc">400 г • Global Village</div></div></div>
+
+                    <!-- Бакалея -->
+                    <h3 style="font-size: 14px; color: #666; margin: 24px 0 8px 0; text-transform: uppercase;">Бакалея и крупы</h3>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Овсяные хлопья (Геркулес)</div><div class="sl_item_desc">400 г • Станция Молочная</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Гречневая крупа</div><div class="sl_item_desc">800 г • Увелка</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Макароны (Пенне)</div><div class="sl_item_desc">450 г • Barilla</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Масло подсолнечное</div><div class="sl_item_desc">1 л • Золотая Семечка</div></div></div>
+
+                    <!-- Молочные продукты -->
+                    <h3 style="font-size: 14px; color: #666; margin: 24px 0 8px 0; text-transform: uppercase;">Молочное и яйца</h3>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Сливки 20%</div><div class="sl_item_desc">200 мл • Домик в деревне</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Творог 5%</div><div class="sl_item_desc">300 г • Простоквашино</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Сыр Полутвердый</div><div class="sl_item_desc">200 г • Брест-Литовск</div></div></div>
+                    <div class="sl_item checked"><div class="sl_checkbox"></div><div><div class="sl_item_name">Яйцо куриное С1</div><div class="sl_item_desc">10 шт • Селяночка</div></div></div>
+                </div>
+                <div class="sl_footer">
+                    <button class="btn_final_buy" id="btnFinalBuy">Добавить в корзину (4 250 ₽)</button>
+                </div>
+            </div>
+
             <div class="survey_step_wrapper">
                     <div class="survey_header">
                         <button class="survey_back_btn" id="surveyBackBtn">
@@ -2279,6 +2478,46 @@
                     </div>
                 </div>
 
+
+                <!-- ШАГ АВТОРИЗАЦИИ X5ID -->
+                <div id="x5idAuthWrapper">
+                    <div class="auth-content">
+                        <!-- Железобетонная шапка -->
+                        <div class="content-header" style="position: relative; display: flex; justify-content: center; align-items: center; margin-bottom: 32px;">
+
+                            <!-- Логотип (добавлен flex-shrink: 0 чтобы не плющился) -->
+                            <svg width="116" height="32" viewBox="0 0 116 32" style="flex-shrink: 0;" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="m22.421 23.78-2.643-4.408-2.589 4.409H14.09l3.982-6.641-4.058-6.165h3.237l2.6 4.116 2.48-4.116h3.098l-3.992 6.366 4.102 6.44H22.42zM35.613 19.427c0 2.817-2.115 4.573-4.886 4.573-2.443 0-4.5-1.353-4.7-4.299h2.644c.182 1.28 1.203 1.83 2.315 1.83 1.385 0 1.983-.933 1.983-2.14 0-1.263-.93-2.05-2.224-2.05-1.075 0-1.786.512-2.114 1.061h-2.527l.873-7.427h8.31l-.277 2.488h-5.944l-.236 2.458s.625-.739 2.517-.739c2.279 0 4.266 1.537 4.266 4.245z" fill="#000"/><path d="M26.34 9.379C24.93 3.87 20.463 0 11.193 0H0l1.52 10.31c1.142 9.305 4.688 12.298 10.963 13.4.03.005.228.033.23-.2a.203.203 0 0 0-.124-.188C8.347 21.53 7.863 15.653 6.957 9.756l-.7-4.7h6.39c5.89 0 10.438-.094 13.319 4.47.043.064.11.112.188.112.112 0 .195-.09.195-.202a.344.344 0 0 0-.01-.057z" fill="#5FAF2D"/><path d="M38.455 10.975h1.823V23.78h-1.823V10.975zM43.447 10.975h5.378c1.35 0 2.546.268 3.591.805 1.046.537 1.857 1.29 2.434 2.259.577.97.866 2.083.866 3.339 0 1.256-.289 2.369-.866 3.339-.577.97-1.388 1.723-2.434 2.259-1.045.537-2.242.805-3.59.805h-5.379V10.975zm5.269 11.214c1.032 0 1.941-.2 2.725-.603a4.36 4.36 0 0 0 1.814-1.693c.426-.725.638-1.564.638-2.515 0-.951-.212-1.79-.638-2.516a4.36 4.36 0 0 0-1.814-1.692c-.784-.402-1.693-.604-2.725-.604H45.27v9.623h3.446z" fill="#000"/><path fill-rule="evenodd" clip-rule="evenodd" d="M72.101 11.9a.565.565 0 0 1 .8-.799l4 4c.22.22.22.578 0 .8l-4 4a.565.565 0 0 1-.8-.8l3.035-3.035h-8.135a.565.565 0 1 1 0-1.13h8.135L72.102 11.9z" fill="#6C737D"/><rect x="88" y="2" width="28" height="28" rx="4" fill="#FFDE00"/><path d="M93.688 6.13H96v9.188h-2.313V6.13zm1.56 0h5.846v1.855h-5.837V6.13h-.01zm.018 4.002h5.149v1.882h-5.149v-1.882zM104.929 15.235a3.884 3.884 0 0 1-1.248-.624 4.139 4.139 0 0 1-.936-.982 4.427 4.427 0 0 1-.587-1.303 6.27 6.27 0 0 1-.193-1.597c0-.578.064-1.11.193-1.597.128-.486.33-.927.587-1.312.257-.386.569-.716.936-.982.367-.276.78-.477 1.248-.615a5.291 5.291 0 0 1 1.506-.211c.541 0 1.046.073 1.523.21.468.138.891.35 1.249.616.357.275.669.596.936.982.266.385.459.826.596 1.312.138.487.202 1.028.202 1.597 0 .578-.064 1.11-.202 1.597-.137.486-.33.927-.596 1.303a4.325 4.325 0 0 1-.936.982 3.704 3.704 0 0 1-1.249.624 5.41 5.41 0 0 1-1.523.211 4.98 4.98 0 0 1-1.506-.211zm2.295-1.725c.239-.083.45-.202.633-.358a1.93 1.93 0 0 0 .45-.588c.11-.238.202-.504.266-.807.064-.303.101-.643.101-1.028s-.037-.725-.101-1.028a3.785 3.785 0 0 0-.266-.808 1.692 1.692 0 0 0-.45-.587 1.941 1.941 0 0 0-.633-.358 2.377 2.377 0 0 0-.79-.129c-.284 0-.55.046-.789.129s-.44.202-.624.358c-.183.156-.33.358-.45.587a2.992 2.992 0 0 0-.266.808 5.768 5.768 0 0 0-.082 1.028c0 .385.027.725.082 1.028.055.303.147.569.266.807.119.24.276.432.45.597.184.165.386.284.624.358.239.082.496.12.789.12.294 0 .56-.047.79-.13zM96 25.762a3.96 3.96 0 0 1-1.23-.615 4.112 4.112 0 0 1-.927-.982 4.356 4.356 0 0 1-.578-1.313 6.292 6.292 0 0 1-.193-1.596c0-.579.064-1.11.193-1.597.129-.487.321-.927.578-1.322.257-.385.57-.716.927-.982.358-.266.771-.468 1.23-.615a5.157 5.157 0 0 1 1.487-.21 5.24 5.24 0 0 1 1.505.21c.459.138.872.34 1.23.615.358.266.661.597.918.982.257.386.45.826.587 1.322.138.486.202 1.028.202 1.597 0 .578-.064 1.11-.202 1.596-.137.487-.33.927-.587 1.313-.257.386-.56.716-.918.982-.358.275-.77.477-1.23.615a5.234 5.234 0 0 1-1.505.211A5.152 5.152 0 0 1 96 25.762zm2.258-1.726c.23-.091.431-.21.615-.357.174-.156.321-.349.431-.588a3.71 3.71 0 0 0 .266-.817c.065-.303.092-.651.092-1.037 0-.385-.027-.734-.092-1.037a3.412 3.412 0 0 0-.265-.817 1.774 1.774 0 0 0-1.047-.945 2.058 2.058 0 0 0-.77-.128 2.21 2.21 0 0 0-.763.128c-.229.092-.431.211-.615.358-.183.156-.33.349-.45.587-.119.24-.21.505-.265.817a5.064 5.064 0 0 0-.092 1.037c0 .386.027.735.092 1.038.064.303.146.578.266.816.119.239.266.432.45.588.183.156.385.275.614.358.23.082.478.128.762.128.285.01.541-.037.771-.128zM102.818 16.648h2.166v9.187h-2.166v-9.187zm4.378 7.296a1.79 1.79 0 0 0 .652-.348c.183-.156.34-.349.468-.57.129-.22.22-.477.284-.77.065-.285.092-.615.092-.973 0-.367-.027-.698-.092-1a3.054 3.054 0 0 0-.284-.799 2.278 2.278 0 0 0-.468-.587 1.952 1.952 0 0 0-.652-.358 2.582 2.582 0 0 0-.816-.12h-2.038l.156-1.79h1.882c.578 0 1.101.065 1.578.194.478.128.9.33 1.267.587.367.266.679.578.936.955.257.376.45.798.579 1.285.128.486.192 1.018.192 1.606 0 .569-.064 1.092-.192 1.578a4.067 4.067 0 0 1-.579 1.276 3.499 3.499 0 0 1-.936.936 3.98 3.98 0 0 1-1.267.57c-.477.128-1 .192-1.578.192h-2.194l.248-1.79h1.946c.293.037.568 0 .816-.074z" fill="#251F20"/></svg>
+
+                            <!-- Крестик (добавлено абсолютное позиционирование) -->
+                            <div id="close-x5-button" style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); cursor: pointer; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z" fill="#6C737D"/></svg>
+                            </div>
+
+                        </div>
+                        <div class="auth-content-main">
+                            <form id="kc-form-login" class="mb-2" method="post">
+                                <div id="kc-content-wrapper" class="mb-4">
+                                    <div class="content-title">
+                                        <div class="title" style="font-size: 24px; font-weight: bold; margin-bottom: 24px;">Авторизация X5ID</div>
+                                    </div>
+                                    <div class="content-main-section" style="text-align: left; margin-bottom: 24px;">
+                                        <label for="phone" class="label" style="display: block; font-size: 14px; color: #666; margin-bottom: 8px;">Введите номер телефона</label>
+                                        <input tabindex="1" id="phone" name="phone" class="input" style="width: 100%; border: 1px solid #ccc; border-radius: 8px; padding: 14px; font-size: 16px; box-sizing: border-box;" autocomplete="tel" type="text" autofocus maxlength="21" placeholder="+7 (___) ___-__-__" />
+                                    </div>
+                                </div>
+                                <div id="kc-footer-wrapper">
+                                    <button class="submit-button btn btn-primary" id="fake_submit_button" style="width: 100%; background: #5FAF2D; color: #fff; border: none; border-radius: 8px; padding: 16px; font-size: 16px; cursor: pointer; font-weight: 500;">
+                                        <span class="submit-text">Отправить код</span>
+                                    </button>
+                                </div>
+                            </form>
+                            <button id="about-x5id-button" class="btn btn-base drawer-open" style="background: transparent; border: none; color: #666; cursor: pointer; margin-top: 16px;">Что такое X5ID?</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- КОНЕЦ ШАГА АВТОРИЗАЦИИ X5ID -->
+
                 <div class="generated_menu_wrapper">
                     <!-- Hero Banner -->
                     <div class="gm_banner">
@@ -2289,8 +2528,8 @@
                         </div>
                     </div>
 
-                    <!-- Info Box -->
-                    <div class="gm_info_box">
+                    <!-- Блок УСПЕХА (Скрыт по умолчанию) -->
+                    <div class="gm_info_box" id="gmInfoBox" style="display: none;">
                         <div class="gm_info_text">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#398829" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
                             <div class="gm_info_text_inner">
@@ -2299,6 +2538,19 @@
                             </div>
                         </div>
                         <button class="gm_info_btn" id="openSettingsBtn">Настроить</button>
+                    </div>
+
+                    <!-- Блок МИНИ-ОПРОСА (Показывается неавторизованным/непрошедшим) -->
+                    <div class="mini_survey_block" id="gmMiniSurveyBlock">
+                        <div class="mini_survey_icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                        </div>
+                        <div class="mini_survey_content">
+                            <div class="mini_survey_meta">Мини-опрос · 30 сек</div>
+                            <div class="mini_survey_title">Подберём меню под вас за 30 секунд</div>
+                            <p class="mini_survey_desc">Ответьте на пару вопросов — уберём то, что не подходит, и добавим любимое.</p>
+                        </div>
+                        <button class="btn_take_survey" id="openSurveyFromGmBtn">Пройти</button>
                     </div>
 
                     <!-- Description -->
@@ -2374,13 +2626,13 @@
                                 </div>
                                 <img src="photos/buckwheat_mushrooms_1777455424391.png" class="gm_meal_photo" alt="">
                             </div>
-                            <div class="gm_meal_card yellow_card">
+                            <div class="gm_meal_card nocook_card">
                                 <div class="gm_swap_icon">
                                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
                                 </div>
                                 <div class="gm_meal_info">
-                                    <div class="gm_meal_title">БЕЗ ГОТОВКИ</div>
-                                    <div class="gm_meal_subtitle" style="font-size: 12px; line-height: 1.3;">Готовый ужин из Пятерочки или Перекрестка</div>
+                                    <div class="gm_meal_title">Котлета по-киевски с пюре</div>
+                                    <div class="gm_meal_subtitle">Пятёрочка Кафе</div>
                                 </div>
                                 <img src="photos/pyaterochka_ready_meal_russian_text_1777456148805.png" class="gm_meal_photo" alt="">
                             </div>
@@ -2515,13 +2767,13 @@
                                     </div>
                                     <img src="photos/chicken_pasta_1777400175055.png" class="gm_meal_photo" alt="">
                                 </div>
-                                <div class="gm_meal_card yellow_card">
+                                <div class="gm_meal_card nocook_card">
                                     <div class="gm_swap_icon">
                                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="14" x2="21" y2="3"></line><polyline points="8 21 3 21 3 16"></polyline><line x1="20" y1="10" x2="3" y2="21"></line></svg>
                                     </div>
                                     <div class="gm_meal_info">
-                                        <div class="gm_meal_title">БЕЗ ГОТОВКИ</div>
-                                        <div class="gm_meal_subtitle" style="font-size: 12px; line-height: 1.3;">Готовый ужин из Пятерочки или Перекрестка</div>
+                                        <div class="gm_meal_title">Котлета по-киевски с пюре</div>
+                                        <div class="gm_meal_subtitle">Пятёрочка Кафе</div>
                                     </div>
                                     <img src="photos/pyaterochka_ready_meal_russian_text_1777456148805.png" class="gm_meal_photo" alt="">
                                 </div>
@@ -2569,6 +2821,12 @@
                         <div class="gm_hide_more" id="gmHideMoreBtn">
                             &uarr; скрыть
                         </div>
+                    </div>
+                    
+                    <!-- Плавающая кнопка корзины (FAB) -->
+                    <div class="fab_cart" id="openChecklistBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        <div class="fab_cart_badge">4 250 ₽</div>
                     </div>
                 </div>
 
@@ -2643,8 +2901,7 @@
 
                     <div class="sm_section_title">Стоп-лист</div>
                     <div class="sm_stop_tags">
-                        <div class="sm_stop_tag">Орехи <span class="sm_stop_tag_remove">✕</span></div>
-                        <div class="sm_stop_tag">Глютен <span class="sm_stop_tag_remove">✕</span></div>
+                        <!-- По дефолту пусто -->
                     </div>
                     <div class="sm_stop_input_row">
                         <input type="text" class="sm_stop_input" placeholder="Введите ингредиент...">
@@ -2692,120 +2949,170 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
+    // Получаем ссылки на основные блоки
     const mainContent = document.querySelector('.main_content_wrapper');
     const surveyStep1 = document.querySelector('.survey_step_wrapper');
     const surveyStep2 = document.querySelector('.survey_step_2_wrapper');
     const generatedMenu = document.querySelector('.generated_menu_wrapper');
     const settingsMenu = document.querySelector('.settings_menu_wrapper');
-    
-    // Buttons
-    const openBtn = document.querySelector('.btn_take_survey');
+
+    // Элементы для баннеров персонализации
+    const gmInfoBox = document.getElementById('gmInfoBox');
+    const gmMiniSurveyBlock = document.getElementById('gmMiniSurveyBlock');
+
+    // Кнопки
     const backBtn1 = document.getElementById('surveyBackBtn');
     const continueBtn1 = document.getElementById('surveyContinueBtn');
     const backBtn2 = document.getElementById('surveyBackBtn2');
     const finishBtn = document.getElementById('surveyFinishBtn');
     const openSettingsBtn = document.getElementById('openSettingsBtn');
     const applySettingsBtn = document.getElementById('applySettingsBtn');
-    const openMenuLandingBtn = document.querySelector('.btn_open_menu');
-    const settingsLandingBtn = document.querySelector('.btn_settings');
+    const openSurveyFromGmBtn = document.getElementById('openSurveyFromGmBtn');
     const gmLoadMoreBtn = document.getElementById('gmLoadMoreBtn');
     const gmHideMoreBtn = document.getElementById('gmHideMoreBtn');
     const gmWrapper = document.querySelector('.generated_menu_wrapper');
-    
-    // Cards
+
+    // Карточки
     const cards1 = document.querySelectorAll('.cuisine_card');
     const cards2 = document.querySelectorAll('.exclude_card');
 
-    // Switch to step 1
-    openBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        mainContent.style.display = 'none';
-        surveyStep1.style.display = 'block';
-        surveyStep2.style.display = 'none';
-        generatedMenu.style.display = 'none';
-        settingsMenu.style.display = 'none';
-    });
+    // --- ИНИЦИАЛИЗАЦИЯ (СТАРТОВОЕ СОСТОЯНИЕ) ---
+    mainContent.style.display = 'none';
+    surveyStep1.style.display = 'none';
+    surveyStep2.style.display = 'none';
+    settingsMenu.style.display = 'none';
 
-    // Back to main from step 1
+    generatedMenu.style.display = 'block';
+    if (gmInfoBox) gmInfoBox.style.display = 'none';
+    if (gmMiniSurveyBlock) gmMiniSurveyBlock.style.display = 'flex';
+    // ---------------------------------------------
+
+    // Клик "Пройти" опрос из дефолтного меню
+    if (openSurveyFromGmBtn) {
+        openSurveyFromGmBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            generatedMenu.style.display = 'none';
+            surveyStep1.style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // Возврат из шага 1
     backBtn1.addEventListener('click', () => {
         surveyStep1.style.display = 'none';
-        mainContent.style.display = 'block';
+        generatedMenu.style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    // Continue to step 2
+    // Переход к шагу 2
     continueBtn1.addEventListener('click', () => {
         surveyStep1.style.display = 'none';
         surveyStep2.style.display = 'block';
     });
 
-    // Back to step 1 from step 2
+    // Возврат из шага 2 в шаг 1
     backBtn2.addEventListener('click', () => {
         surveyStep2.style.display = 'none';
         surveyStep1.style.display = 'block';
     });
 
-    // Finish survey
+    // Успешное завершение опроса
+    // --- ИНТЕГРАЦИЯ X5ID: ПОИСК ЭЛЕМЕНТОВ ---
+    const x5idAuthWrapper = document.getElementById('x5idAuthWrapper');
+    const fakeSubmitBtn = document.getElementById('fake_submit_button');
+    const closeX5Button = document.getElementById('close-x5-button');
+
+    // Кнопка завершения опроса -> Переход к X5ID
     finishBtn.addEventListener('click', () => {
         surveyStep2.style.display = 'none';
+
+        // 1. ПОКАЗЫВАЕМ сгенерированное меню на заднем фоне
         generatedMenu.style.display = 'block';
         window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        // 2. ПОКАЗЫВАЕМ попап авторизации поверх меню
+        if (x5idAuthWrapper) {
+            x5idAuthWrapper.style.display = 'flex';
+            document.body.style.overflow = 'hidden'; // Блокируем скролл страницы под попапом
+        }
     });
 
-    // Open settings
+    // Крестик в интерфейсе X5ID (Отмена авторизации)
+    if (closeX5Button) {
+        closeX5Button.addEventListener('click', () => {
+            // Просто скрываем попап и разрешаем пользователю смотреть меню
+            x5idAuthWrapper.style.display = 'none';
+            document.body.style.overflow = ''; // Возвращаем скролл страницы
+
+            if (gmInfoBox) gmInfoBox.style.display = 'flex';
+            if (gmMiniSurveyBlock) gmMiniSurveyBlock.style.display = 'none';
+        });
+    }
+
+    // Симуляция отправки формы в X5ID (Успешная авторизация)
+    if (fakeSubmitBtn) {
+        fakeSubmitBtn.addEventListener('click', (e) => {
+            e.preventDefault(); // Останавливаем реальную отправку формы
+
+            const btnText = fakeSubmitBtn.querySelector('.submit-text');
+            if(btnText) btnText.innerText = 'Проверка...';
+            fakeSubmitBtn.style.opacity = '0.7';
+
+            setTimeout(() => {
+                if(btnText) btnText.innerText = 'Отправить код';
+                fakeSubmitBtn.style.opacity = '1';
+
+                // Скрываем авторизацию
+                x5idAuthWrapper.style.display = 'none';
+                document.body.style.overflow = ''; // Возвращаем скролл страницы
+
+                // Меню уже на фоне, просто убеждаемся, что плашка успеха видна
+                if (gmInfoBox) gmInfoBox.style.display = 'flex';
+                if (gmMiniSurveyBlock) gmMiniSurveyBlock.style.display = 'none';
+            }, 1000); // 1 секунда имитации загрузки
+        });
+    }
+
+    // Открытие настроек из меню
     openSettingsBtn.addEventListener('click', () => {
         generatedMenu.style.display = 'none';
         settingsMenu.style.display = 'block';
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    // Apply settings
+    // Сохранение ручных настроек
     applySettingsBtn.addEventListener('click', () => {
         settingsMenu.style.display = 'none';
         generatedMenu.style.display = 'block';
+
+        if (gmInfoBox) gmInfoBox.style.display = 'flex';
+        if (gmMiniSurveyBlock) gmMiniSurveyBlock.style.display = 'none';
+
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    // Landing page buttons
-    if (openMenuLandingBtn) {
-        openMenuLandingBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            mainContent.style.display = 'none';
-            generatedMenu.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-    }
-
-    if (settingsLandingBtn) {
-        settingsLandingBtn.addEventListener('click', () => {
-            mainContent.style.display = 'none';
-            settingsMenu.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-    }
-
+    // Раскрытие/скрытие сетки меню
     if (gmLoadMoreBtn) {
         gmLoadMoreBtn.addEventListener('click', () => {
             gmWrapper.classList.add('expanded');
         });
     }
-
     if (gmHideMoreBtn) {
         gmHideMoreBtn.addEventListener('click', () => {
             gmWrapper.classList.remove('expanded');
             setTimeout(() => {
-                const infoBox = document.querySelector('.gm_info_box');
-                if (infoBox) {
-                    window.scrollTo({ top: infoBox.offsetTop - 20, behavior: 'smooth' });
+                const targetBox = gmInfoBox.style.display !== 'none' ? gmInfoBox : gmMiniSurveyBlock;
+                if (targetBox) {
+                    window.scrollTo({ top: targetBox.offsetTop - 20, behavior: 'smooth' });
                 }
-            }, 100); // Small delay to let the animation start
+            }, 100);
         });
     }
 
-    // UI Interactions for settings
+    // Взаимодействия с UI настроек
     const simpleBtns = document.querySelectorAll('.sm_simple_btn_js');
     simpleBtns.forEach(btn => {
         btn.addEventListener('click', () => {
-            // Very simple single selection per row
             const parent = btn.parentElement;
             parent.querySelectorAll('.sm_simple_btn_js').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
@@ -2832,7 +3139,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Card selection Step 1
+    // Логика выбора карточек (Опрос)
     cards1.forEach(card => {
         card.addEventListener('click', () => {
             card.classList.toggle('selected');
@@ -2845,26 +3152,26 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Card selection Step 2
     cards2.forEach(card => {
         card.addEventListener('click', () => {
             card.classList.toggle('selected');
         });
     });
 
-    // Custom tag logic
+    // --- ЛОГИКА ДОБАВЛЕНИЯ ТЕГОВ В МИНИ-ОПРОСЕ (ШАГ 2) ---
     const customInput = document.querySelector('.custom_exclude_input');
     const addCustomBtn = document.querySelector('.btn_add_custom');
     const customTagsWrap = document.getElementById('customExcludeTags');
 
-    const addTag = () => {
+    const addTag = (e) => {
+        if(e) e.preventDefault();
         const val = customInput.value.trim();
         if (val) {
             const tag = document.createElement('div');
             tag.className = 'custom_tag';
             tag.innerHTML = `
                 ${val}
-                <div class="custom_tag_remove">
+                <div class="custom_tag_remove" style="cursor: pointer; display: flex; align-items: center;">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
                 </div>
             `;
@@ -2874,9 +3181,83 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    addCustomBtn.addEventListener('click', addTag);
-    customInput.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') addTag();
+    if(addCustomBtn && customInput) {
+        addCustomBtn.addEventListener('click', addTag);
+        customInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                addTag();
+            }
+        });
+    }
+
+    // --- ЛОГИКА ДОБАВЛЕНИЯ ТЕГОВ В НАСТРОЙКАХ (СТОП-ЛИСТ) ---
+    const smStopInput = document.querySelector('.sm_stop_input');
+    const smStopAddBtn = document.querySelector('.sm_stop_add_btn');
+    const smStopTagsWrap = document.querySelector('.sm_stop_tags');
+
+    const addSmStopTag = (e) => {
+        if(e) e.preventDefault();
+        const val = smStopInput.value.trim();
+        if (val) {
+            const tag = document.createElement('div');
+            tag.className = 'sm_stop_tag';
+            tag.innerHTML = `${val} <span class="sm_stop_tag_remove" style="cursor: pointer;">✕</span>`;
+
+            tag.querySelector('.sm_stop_tag_remove').addEventListener('click', () => tag.remove());
+
+            smStopTagsWrap.appendChild(tag);
+            smStopInput.value = '';
+        }
+    };
+
+    if (smStopAddBtn && smStopInput) {
+        smStopAddBtn.addEventListener('click', addSmStopTag);
+        smStopInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                addSmStopTag();
+            }
+        });
+    }
+
+    // Оживляем крестики у тегов, если они были в HTML по умолчанию
+    document.querySelectorAll('.sm_stop_tag_remove').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.target.closest('.sm_stop_tag').remove();
+        });
+    });
+    // --- ЛОГИКА КОРЗИНЫ ---
+    const slDrawer = document.getElementById('slDrawer');
+    const slOverlay = document.getElementById('slOverlay');
+
+    // Слушаем клик на "Собрать корзину"
+    document.getElementById('openChecklistBtn').addEventListener('click', () => {
+        slOverlay.style.display = 'block';
+        setTimeout(() => slDrawer.classList.add('active'), 10);
+    });
+
+    // Закрытие списка
+    const closeSl = () => {
+        slDrawer.classList.remove('active');
+        setTimeout(() => slOverlay.style.display = 'none', 300);
+    };
+    document.getElementById('closeSl').addEventListener('click', closeSl);
+    slOverlay.addEventListener('click', closeSl);
+
+    // Клик по товарам (галочки)
+    document.querySelectorAll('.sl_item').forEach(item => {
+        item.addEventListener('click', () => item.classList.toggle('checked'));
+    });
+
+    // Финальная покупка
+    document.getElementById('btnFinalBuy').addEventListener('click', function() {
+        this.innerText = 'Добавляем...';
+        setTimeout(() => {
+            this.innerText = 'Товары в корзине!';
+            this.style.background = '#398829';
+            setTimeout(closeSl, 1000);
+        }, 800);
     });
 });
 </script>
